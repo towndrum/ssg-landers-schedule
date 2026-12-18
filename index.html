@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SSG 랜더스 2027 경기 일정</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+/* Wanted Design System 토큰 (브랜드 색만 SSG 랜더스 레드로 교체) */
+:root{color-scheme:light dark;
+--bg1:light-dark(#ffffff,#1b1c1e);--bg2:light-dark(#f7f7f8,#0f0f10);--elev:light-dark(#ffffff,#212225);
+--fill:light-dark(#70737c14,#70737c38);--fill2:light-dark(#70737c0d,#70737c29);
+--fgs:light-dark(#000000,#ffffff);--fg:light-dark(#171719,#f7f7f8);--fg2:light-dark(#2e2f33e0,#c2c4c8e0);--fg3:light-dark(#37383c9c,#aeb0b69c);--fg4:light-dark(#37383c47,#aeb0b647);
+--line:light-dark(#70737c38,#70737c59);--line2:light-dark(#70737c29,#70737c47);--line3:light-dark(#70737c14,#70737c38);
+--brand:light-dark(#ce0e2d,#ff4d64);--brand-soft:light-dark(#ce0e2d12,#ff4d6426);--brand-line:light-dark(#ce0e2d40,#ff4d6466);
+--gold:light-dark(#9a7330,#d9b46c);--gold-fill:light-dark(#c8a45c,#d9b46c);
+--inv:light-dark(#1b1c1e,#ffffff);--fginv:light-dark(#ffffff,#171719);--neg:light-dark(#ff4242,#ff6363);
+--loss:light-dark(#70737c,#5a5c63);--dim:light-dark(#17171985,#171719bd);
+--sh-n:0 0 1px rgba(0,0,0,.08),0 0 1px rgba(0,0,0,.08),0 1px 2px rgba(0,0,0,.12);
+--sh-e:0 0 1px rgba(0,0,0,.08),0 1px 4px rgba(0,0,0,.08),0 2px 8px rgba(0,0,0,.12);
+--sh-h:0 0 8px rgba(0,0,0,.08),0 8px 16px rgba(0,0,0,.08),0 16px 20px rgba(0,0,0,.12);
+--font:"Pretendard","Pretendard JP",-apple-system,BlinkMacSystemFont,system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg2);color:var(--fg);font:400 16px/24px var(--font);letter-spacing:.0057em;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.disp{font-family:var(--font);margin:0}
+button,input,textarea{font-family:var(--font);color:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible,label:focus-within{outline:none;box-shadow:0 0 0 4px var(--brand-line)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+@media(max-width:600px){.wrap{padding:0 16px}}
+
+/* 리그 순위 · 소식 */
+.lg{padding:8px 0 24px}
+.lg .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:900px){.lg .wrap{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--elev);border-radius:20px;box-shadow:var(--sh-n);padding:20px}
+.panel h2{font-size:22px;line-height:30px;font-weight:600;letter-spacing:-.0194em}
+.panel .sub{color:var(--fg3);font-size:13px;line-height:18px;margin:2px 0 12px}
+.phead{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;flex-wrap:wrap}
+.phead>div:first-child{flex:1 1 200px}
+#nf{flex:none}#nf button{white-space:nowrap;padding:0 12px}
+.scroll{overflow-x:auto}
+.std{width:100%;border-collapse:collapse;font-size:14px;line-height:20px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.std th{font-size:12px;line-height:16px;font-weight:600;color:var(--fg3);text-align:right;padding:8px 6px;border-bottom:1px solid var(--line2)}
+.std td{text-align:right;padding:9px 6px;border-bottom:1px solid var(--line3)}
+.std th:nth-child(-n+2),.std td:nth-child(-n+2){text-align:left}
+.std td:first-child{font-weight:600;width:28px}
+.std .tm{display:flex;align-items:center;gap:8px;font-weight:600}
+.std tr.me td{background:var(--brand-soft)}
+.std tr.me td:first-child{box-shadow:inset 3px 0 0 var(--brand)}
+.std tr.cut td{border-bottom:2px dashed var(--gold-fill)}
+.std .pct{font-weight:600}
+.std .hide-s{}
+@media(max-width:600px){.std .hide-s{display:none}.std th,.std td{padding:8px 4px}}
+.trend{margin-top:16px}
+.trend h3{font-size:15px;line-height:22px;font-weight:600;margin:0 0 6px}
+.trend svg{display:block;width:100%;height:180px}
+.trend .empty{font-size:13px;color:var(--fg3);padding:16px;border-radius:12px;background:var(--fill2);text-align:center}
+.news{list-style:none;margin:0;padding:0}
+.news li{border-bottom:1px solid var(--line3)}
+.news li:last-child{border-bottom:0}
+.news a{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;padding:12px 2px;color:inherit;text-decoration:none}
+.news a:hover .nt{text-decoration:underline}
+.news .kd{grid-row:span 2;align-self:start;margin-top:2px;font-size:11px;line-height:14px;font-weight:600;border-radius:6px;padding:2px 6px}
+.news .kd.video{background:var(--brand);color:#fff}.news .kd.news{background:var(--fill);color:var(--fg2)}
+.news .nt{font-size:15px;line-height:22px;font-weight:500;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.news .nm{font-size:12px;line-height:16px;color:var(--fg3)}
+.news-empty{font-size:14px;color:var(--fg3);padding:20px;text-align:center}
+
+/* 구장 */
+.park{padding:8px 0 24px}
+.park .top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:end;margin-bottom:14px}
+.park h2{font-size:28px;line-height:38px;font-weight:700;letter-spacing:-.0236em}
+.park .lead{font-size:15px;line-height:22px;color:var(--fg2);margin:4px 0 0;max-width:62ch}
+.park .lead b{color:var(--brand);font-weight:600}
+.left{background:var(--brand);color:#fff;border-radius:16px;padding:14px 18px;text-align:center;min-width:150px}
+.left small{display:block;font-size:13px;line-height:18px;font-weight:500;opacity:.92}
+.left strong{display:block;font-size:36px;line-height:44px;font-weight:700;letter-spacing:-.02em}
+@media(max-width:600px){.park .top{grid-template-columns:minmax(0,1fr)}.left{text-align:left;display:flex;align-items:baseline;gap:10px}.left strong{font-size:28px;line-height:36px}}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
+.pc.wide{grid-column:1/-1}
+.pc h3{font-size:17px;line-height:24px;font-weight:600;margin:0 0 10px}
+.pc dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;margin:0;font-size:14px;line-height:20px}
+.pc dt{color:var(--fg3);font-weight:500}.pc dd{margin:0;font-weight:500}
+.pc ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:20px}
+.pc li b{font-weight:600}
+.pc li span{color:var(--fg3)}
+.links{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.lbtn{display:inline-flex;align-items:center;height:40px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--elev);font-size:14px;line-height:20px;font-weight:600;color:var(--fg);text-decoration:none}
+.lbtn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.wx{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:6px}
+.wx>div{border-radius:12px;background:var(--fill2);padding:10px 8px;text-align:center;font-size:12px;line-height:16px}
+@media(max-width:600px){.wx{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}.wx>div{flex:0 0 84px;scroll-snap-align:start}}
+.wx>div.g{background:var(--brand-soft);box-shadow:inset 0 0 0 1px var(--brand-line)}
+.wx b{display:block;font-size:13px;line-height:18px;font-weight:600}
+.wx .c{font-size:14px;line-height:20px;font-weight:600;margin:4px 0 2px}
+.wx .p{color:var(--fg3)}
+.wx .p.hi{color:var(--brand);font-weight:600}
+.wx .vs{display:block;color:var(--brand);font-weight:600;margin-top:2px}
+.src{font-size:12px;line-height:16px;color:var(--fg3);margin-top:10px}
+
+/* 구독 */
+.sub-box{padding:0 0 48px}
+.sub-box .panel{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center}
+@media(max-width:760px){.sub-box .panel{grid-template-columns:minmax(0,1fr)}}
+.sub-box p{margin:4px 0 0;font-size:14px;line-height:20px;color:var(--fg3)}
+.url{display:flex;gap:8px;margin-top:10px}
+.url input{flex:1;height:44px;border-radius:12px;border:1px solid var(--line2);background:var(--bg2);color:var(--fg2);font:400 14px/20px var(--font);padding:0 12px}
+.url button{height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--elev);font-size:14px;font-weight:600}
+.next .wxl{font-size:13px;line-height:18px;color:var(--fg3);margin-top:6px}
+.next .wxl b{color:var(--brand);font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* 엠블럼 */
+.em{--c:#555;display:inline-grid;place-items:center;width:var(--s,32px);height:var(--s,32px);flex:none;border-radius:9999px;background:var(--c);color:#fff;font:700 calc(var(--s,32px)*.36)/1 var(--font);letter-spacing:-.02em;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.28)}
+.em.ssg{background:#ce0e2d;box-shadow:inset 0 0 0 calc(var(--s,32px)*.06) #c8a45c;font-size:calc(var(--s,32px)*.3)}
+.em img{width:100%;height:100%;object-fit:contain;border-radius:9999px;background:#fff}
+.em.has{background:#fff;box-shadow:0 0 0 1px var(--line2)}
+
+/* 히어로 */
+.hero{background:#ce0e2d;color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-40px;top:0;bottom:0;width:90px;background:#c8a45c;transform:skewX(-20deg)}
+.hero::before{content:"";position:absolute;right:70px;top:0;bottom:0;width:22px;background:#a50b23;transform:skewX(-20deg)}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;padding-top:40px;padding-bottom:40px;align-items:center}
+.brand{display:flex;gap:20px;align-items:center}
+.brand .em{--s:80px}
+.brand h1{font-size:40px;line-height:52px;font-weight:700;letter-spacing:-.0282em}
+.brand p{margin:8px 0 0;font-size:15px;line-height:22px;color:#fff}
+.brand b{font-weight:600;color:#fff}
+.next{background:var(--elev);color:var(--fg);border-radius:20px;padding:20px;box-shadow:var(--sh-h)}
+.next .lab{font-size:13px;line-height:18px;font-weight:600;color:var(--fg3);display:flex;justify-content:space-between;align-items:center;gap:8px}
+.dday{background:var(--brand);color:#fff;font-weight:600;border-radius:8px;padding:2px 8px;font-size:13px;line-height:18px}
+.next .row{display:flex;align-items:center;gap:12px;margin-top:14px}
+.next .vs{font-size:15px;font-weight:600;color:var(--fg4)}
+.next .disp{font-size:22px!important;line-height:30px;font-weight:600}
+.next .when{font-size:17px;line-height:24px;font-weight:600;margin-top:14px}
+.next .where{font-size:14px;line-height:20px;color:var(--fg3)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:20px;padding-top:24px;padding-bottom:24px}.brand{gap:14px}.brand .em{--s:56px}.brand h1{font-size:28px;line-height:38px}.hero::after,.hero::before{display:none}}
+
+/* 전적 */
+.rec{padding:16px 0 0}
+
+#rec{display:flex;flex-wrap:wrap;gap:4px;background:var(--elev);border-radius:16px;box-shadow:var(--sh-n);padding:8px}
+.stat{display:flex;flex-direction:column;padding:10px 14px;border-radius:12px;flex:1 1 auto}
+.stat small{font-size:13px;line-height:18px;font-weight:500;color:var(--fg3)}
+.stat strong{font-size:20px;line-height:28px;font-weight:600;letter-spacing:-.012em;white-space:nowrap}
+.stat strong.big{color:var(--brand);font-size:22px;line-height:30px}
+.dots{display:flex;gap:4px;margin-top:4px}
+.dot{width:22px;height:22px;border-radius:9999px;display:grid;place-items:center;font-size:11px;line-height:14px;font-weight:600;color:#fff}
+.dot.w{background:var(--brand)}.dot.l{background:var(--loss)}.dot.d{background:var(--gold-fill);color:#171719}.dot.n{background:var(--fill);color:var(--fg4)}
+@media(max-width:600px){.stat{flex:1 1 40%;padding:8px 10px}}
+
+/* 컨트롤 바 */
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg2) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);margin-top:12px}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px;padding-top:12px;padding-bottom:12px;align-items:center;justify-content:space-between}
+.months{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.months button{flex:none;min-width:56px;height:40px;padding:0 14px;border-radius:10px;border:1px solid var(--line2);background:var(--elev);font-size:15px;line-height:22px;font-weight:600;color:var(--fg2)}
+.months button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+.seg{display:inline-flex;gap:2px;padding:3px;border-radius:12px;background:var(--fill)}
+.seg button{height:34px;padding:0 14px;border:0;border-radius:9px;background:none;font-size:14px;line-height:20px;font-weight:600;color:var(--fg3)}
+.seg button[aria-pressed=true]{background:var(--elev);color:var(--fg);box-shadow:var(--sh-n)}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.icsb{height:40px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--elev);font-size:14px;line-height:20px;font-weight:600;color:var(--fg)}
+.icsb[hidden]{display:none}
+@media(max-width:600px){.months{width:100%}.months button{flex:1;min-width:44px;padding:0}.tools{width:100%}.seg{flex:1}.seg button{flex:1;padding:0 6px}.icsb{width:100%}}
+
+/* 월 보드 */
+main{padding:12px 0 40px}
+.mhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:6px;margin:8px 0 10px}
+.mhead h2{font-size:28px;line-height:38px;font-weight:700;letter-spacing:-.0236em}
+.mhead h2 span{color:var(--brand)}
+.mhead .ms{color:var(--fg3);font-size:14px;line-height:20px}
+.mhead .ms b{color:var(--fg);font-weight:600}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;line-height:18px;color:var(--fg3);margin-bottom:12px;align-items:center}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;vertical-align:-1px;margin-right:6px}
+.legend .lh{background:var(--brand)}.legend .la{background:var(--elev);box-shadow:inset 0 0 0 1px var(--line)}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.wd{text-align:center;font-size:13px;line-height:18px;font-weight:600;color:var(--fg3);padding:4px 0}
+.wd:first-child{color:var(--neg)}
+.day{min-height:116px;border-radius:12px;background:var(--elev);border:1px solid var(--line3);padding:10px;display:flex;flex-direction:column;gap:4px;text-align:left;position:relative;font-family:var(--font)}
+.day.empty{background:transparent;border-color:transparent}
+.day .n{font-size:13px;line-height:18px;font-weight:600;color:var(--fg3)}
+.day.today{box-shadow:0 0 0 2px var(--gold-fill)}
+.day.g{box-shadow:var(--sh-n);border-color:transparent;transition:box-shadow .15s,transform .15s}
+.day.g:hover{box-shadow:var(--sh-e);transform:translateY(-1px)}
+.day.g.today{box-shadow:0 0 0 2px var(--gold-fill),var(--sh-n)}
+.day.h{background:linear-gradient(var(--brand-soft),var(--brand-soft)),var(--elev);box-shadow:inset 0 0 0 1px var(--brand-line)}
+.day.h .n{color:var(--brand)}
+.day.dim{opacity:.3}
+.day .t{display:flex;align-items:center;gap:6px}
+.day .op{font-weight:600;font-size:15px;line-height:22px}
+.day .vn{font-size:12px;line-height:16px;color:var(--fg3)}
+.tag{font-size:11px;line-height:14px;font-weight:600;border-radius:6px;padding:2px 6px;width:max-content;letter-spacing:.03em}
+.tag.h{background:var(--brand);color:#fff}.tag.a{background:var(--fill);color:var(--fg2)}
+.res{margin-top:auto;font-size:13px;line-height:18px;font-weight:600;border-radius:8px;padding:3px 8px;width:max-content}
+.res.w{background:var(--brand);color:#fff}.res.l{background:var(--loss);color:#fff}.res.d{background:var(--gold-fill);color:#171719}.res.c{background:var(--fill);color:var(--fg3)}
+.tix{position:absolute;top:8px;right:8px;font-size:11px;line-height:14px;font-weight:600;background:var(--gold-fill);color:#171719;border-radius:6px;padding:2px 6px}
+.it .tix{position:static;margin-left:6px;vertical-align:2px}
+.brk{background:var(--fill2);border-style:dashed;border-color:var(--line2)}
+.brk .bl{font-size:12px;line-height:16px;font-weight:600;color:var(--gold)}
+@media(max-width:760px){.cal{gap:3px}.day{min-height:84px;padding:5px 3px;border-radius:10px;gap:3px;align-items:center;text-align:center}.day .n{align-self:flex-start;padding-left:3px;font-size:12px}.day .t{flex-direction:column;gap:3px}.day .op,.day .vn{display:none}.em.sm{--s:28px}.tag{font-size:10px;padding:1px 4px}.res{font-size:11px;line-height:14px;padding:2px 5px;margin-top:2px}.brk .bl{font-size:10px}.tix{top:3px;right:3px;font-size:9px;padding:0 3px}}
+.list{display:flex;flex-direction:column;background:var(--elev);border-radius:16px;box-shadow:var(--sh-n);overflow:hidden}
+.it{display:grid;grid-template-columns:76px 48px minmax(0,1fr) auto;gap:12px;align-items:center;background:none;border:0;border-bottom:1px solid var(--line3);padding:14px 16px;text-align:left;width:100%;position:relative}
+.it:last-child{border-bottom:0}
+.it:hover{background:var(--fill2)}
+.it.h::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:3px;border-radius:0 3px 3px 0;background:var(--brand)}
+.it.today{background:color-mix(in srgb,var(--gold-fill) 12%,transparent)}
+.it .dt{font-size:17px;line-height:24px;font-weight:600}.it .dt small{display:block;font-weight:400;color:var(--fg3);font-size:13px;line-height:18px}
+.it .who{display:flex;align-items:center;gap:12px}.it .who b{font-size:16px;line-height:24px;font-weight:600}.it .who small{display:block;color:var(--fg3);font-size:13px;line-height:18px}
+.it .meta{display:block;color:var(--fg3);font-size:12px;line-height:16px;margin-top:2px}
+.it .res{margin:0;font-size:14px;line-height:20px;padding:4px 10px}
+.it .pend{font-size:13px;line-height:18px;color:var(--fg4);font-weight:500}
+@media(max-width:600px){.it{grid-template-columns:52px minmax(0,1fr) auto;gap:10px;padding:12px}.it .tg{display:none}}
+.empty-msg{padding:40px;text-align:center;color:var(--fg3);background:var(--elev);border-radius:16px;box-shadow:var(--sh-n)}
+.more{margin-top:12px}
+.soon{border:1px dashed var(--line);border-radius:16px;padding:18px;text-align:center;color:var(--fg3);background:var(--elev);font-size:14px;line-height:20px}
+.soon b{color:var(--fg);display:block;font-size:17px;line-height:24px;font-weight:600;margin-bottom:4px}
+.note{font-size:13px;line-height:18px;color:var(--fg3);margin-top:16px}
+
+/* 상대 팀별 전적 */
+.h2h{padding:8px 0 48px}
+.h2h h2{font-size:22px;line-height:30px;font-weight:600;letter-spacing:-.0194em}
+.h2h .sub{color:var(--fg3);font-size:14px;line-height:20px;margin:2px 0 14px}
+.hgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:10px}
+.hr{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:12px;align-items:center;padding:14px 16px;border-radius:16px;background:var(--elev);box-shadow:var(--sh-n)}
+.hr b{font-size:16px;line-height:24px;font-weight:600}.hr small{color:var(--fg3);font-size:12px;line-height:16px;display:block}
+.hbar{display:flex;height:6px;border-radius:9999px;overflow:hidden;background:var(--fill);margin-top:8px}
+.hbar i{display:block}.hbar .w{background:var(--brand)}.hbar .l{background:var(--loss)}.hbar .d{background:var(--gold-fill)}
+.hr .rec2{font-size:18px;line-height:26px;font-weight:600;text-align:right}
+.hr .rec2 small{font-size:12px;line-height:16px;font-weight:500}
+
+/* 다이얼로그 */
+.ov{position:fixed;inset:0;background:var(--dim);display:none;place-items:center;z-index:20;padding:16px}
+.ov.on{display:grid}
+.md{background:var(--elev);border-radius:24px;width:min(440px,100%);padding:24px;box-shadow:var(--sh-h);max-height:calc(100vh - 32px);overflow:auto}
+.md h3{font-size:20px;line-height:28px;font-weight:600;letter-spacing:-.012em}
+.md .sub{color:var(--fg3);font-size:14px;line-height:20px;margin:2px 0 16px}
+.fs{border:0;padding:0;margin:0 0 18px}
+.fs legend{font-size:13px;line-height:18px;font-weight:600;color:var(--fg3);margin-bottom:8px;padding:0}
+.f2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.f3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.fl{display:flex;flex-direction:column;gap:6px;font-size:13px;line-height:18px;font-weight:600;color:var(--fg2)}
+.fl input,.fl textarea{height:48px;border-radius:12px;border:1px solid var(--line2);background:var(--elev);color:var(--fg);font:400 16px/24px var(--font);padding:0 14px;width:100%}
+.fl textarea{height:80px;padding:12px 14px;resize:vertical}
+.fl input:focus,.fl textarea:focus,.sc input:focus{border-color:var(--brand);box-shadow:0 0 0 4px var(--brand-line);outline:none}
+.fl input:disabled,.fl textarea:disabled,.sc input:disabled{background:var(--fill2);color:var(--fg3)}
+.sc{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:center;text-align:center}
+.sc label{display:flex;flex-direction:column;align-items:center;gap:6px;font-weight:600;font-size:14px;line-height:20px}
+.sc input{width:100%;max-width:120px;height:56px;font:700 28px/1 var(--font);text-align:center;border-radius:12px;border:1px solid var(--line2);background:var(--elev);color:var(--fg)}
+.sc .colon{font-size:24px;font-weight:600;color:var(--fg4)}
+.st{display:flex;gap:2px;margin-top:12px;padding:3px;border-radius:12px;background:var(--fill)}
+.st button{flex:1;height:38px;border-radius:9px;border:0;background:none;font-size:14px;line-height:20px;font-weight:600;color:var(--fg3)}
+.st button[aria-pressed=true]{background:var(--elev);color:var(--fg);box-shadow:var(--sh-n)}
+.st button:disabled{cursor:default}
+.att{display:flex;align-items:center;gap:10px;min-height:48px;padding:10px 14px;border-radius:12px;background:var(--fill2);font-size:15px;line-height:22px;font-weight:600;margin-bottom:16px;cursor:pointer}
+.att input{width:20px;height:20px;accent-color:var(--brand)}
+.att small{font-weight:400;color:var(--fg3)}
+.ro{font-size:13px;line-height:18px;color:var(--fg3);margin:-6px 0 14px}
+.act{display:flex;gap:8px}
+.act button{flex:1;height:48px;padding:0 20px;border-radius:12px;border:1px solid var(--line);background:var(--elev);font-size:16px;line-height:24px;font-weight:600}
+.act .pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.act button[hidden]{display:none}
+.sc .side{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:14px;line-height:20px}
+.sc .side b{font-weight:600}
+.sc .big{font-size:40px;line-height:48px;font-weight:700;letter-spacing:-.02em}
+.stline{text-align:center;margin:8px 0 16px;font-size:14px;line-height:20px;font-weight:600;color:var(--fg3)}
+.stline .res{margin:0 auto}
+.info{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;margin:0 0 16px;padding:14px 16px;border-radius:12px;background:var(--fill2);font-size:14px;line-height:20px}
+.info dt{color:var(--fg3);font-weight:500}.info dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.info:empty{display:none}
+.md .msg{font-size:13px;line-height:18px;color:var(--neg);min-height:18px;margin-top:8px}
+@media(max-width:600px){.ov{place-items:end center;padding:0}.md{border-radius:32px 32px 0 0;width:100%;padding:24px 20px calc(20px + env(safe-area-inset-bottom));max-height:92vh}}
+@media(max-width:400px){.f3{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">
+      <span class="em ssg">SSG</span>
+      <div>
+        <h1>SSG 랜더스<br>2027 경기 일정</h1>
+        <p>KBO 정규시즌 · 홈구장 <b>인천 SSG 랜더스필드</b></p>
+      </div>
+    </div>
+    <div class="next" id="next" aria-live="polite"></div>
+  </div>
+</header>
+
+<section class="rec" aria-label="시즌 전적">
+  <div class="wrap"><div id="rec"></div></div>
+</section>
+
+<nav class="bar" aria-label="보기 설정">
+  <div class="wrap">
+    <div class="months" id="months"></div>
+    <div class="tools">
+      <div class="seg" id="filter">
+        <button data-f="all" aria-pressed="true">전체</button><button data-f="h">홈</button><button data-f="a">원정</button>
+      </div>
+      <div class="seg" id="view">
+        <button data-v="cal" aria-pressed="true">달력</button><button data-v="list">목록</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <div class="wrap">
+    <div class="mhead"><h2 id="mtitle"></h2><div class="ms" id="mstat"></div></div>
+    <div class="legend"><span><i class="lh"></i>홈 (인천)</span><span><i class="la"></i>원정</span><span>경기를 누르면 상세 정보와 직관 체크를 할 수 있어요</span></div>
+    <div id="board"></div>
+    <div class="more" id="more"></div>
+    <p class="note" id="sync">경기 결과를 불러오는 중이에요.</p>
+    <p class="note">※ 전반기 및 8월 15일까지의 일정 기준이며 잔여 일정은 별도 공지됩니다. 경기 시간은 미정입니다. 팀 엠블럼은 공식 로고가 아닌 팀 컬러 표시입니다.</p>
+  </div>
+</main>
+
+
+<section class="lg" aria-label="리그 순위와 구단 소식">
+  <div class="wrap">
+    <div class="panel" id="standings">
+      <div class="phead"><div><h2 id="stdT">KBO 순위</h2><p class="sub" id="stdS">시즌이 시작되면 매일 밤 자동으로 업데이트돼요.</p></div></div>
+      <div class="scroll"><table class="std"><thead><tr><th>순위</th><th>팀</th><th>경기</th><th>승</th><th>무</th><th>패</th><th>승률</th><th>게임차</th><th class="hide-s">최근 10</th><th class="hide-s">연속</th></tr></thead><tbody id="stdB"></tbody></table></div>
+      <div class="trend"><h3 id="trendT">SSG 순위 추이</h3><div id="trendBox"></div></div>
+    </div>
+    <div class="panel" id="newsP">
+      <div class="phead"><div><h2>SSG 랜더스 소식</h2><p class="sub" id="newsS">구단 유튜브와 뉴스 헤드라인이에요.</p></div>
+        <div class="seg" id="nf"><button data-n="all" aria-pressed="true">전체</button><button data-n="news">뉴스</button><button data-n="video">영상</button></div></div>
+      <ul class="news" id="news"><li class="news-empty">소식을 불러오는 중이에요.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="park" aria-labelledby="parkT">
+  <div class="wrap">
+    <div class="panel pc">
+      <div class="phead"><div><h2 id="parkT">랜더스필드 날씨</h2><p class="sub">인천 SSG 랜더스필드 10일 예보예요. 빨간 칸은 홈경기 날이에요.</p></div></div>
+      <div class="wx" id="wx"></div>
+      <p class="src" id="wxS">예보 출처: Open-Meteo</p>
+    </div>
+  </div>
+</section>
+
+<section class="h2h" aria-labelledby="h2hT">
+  <div class="wrap">
+    <h2 id="h2hT">상대 팀별 전적</h2>
+    <p class="sub" id="h2hS">8월 15일까지 일정 기준 · 결과를 입력하면 자동으로 채워져요</p>
+    <div class="hgrid" id="h2h"></div>
+  </div>
+</section>
+<section class="sub-box" aria-labelledby="subT">
+  <div class="wrap">
+    <div class="panel">
+      <div>
+        <h2 id="subT" style="font-size:20px;line-height:28px;font-weight:600">내 캘린더에서 구독하기</h2>
+        <p>휴대폰·PC 캘린더에 이 주소를 구독하면 경기 일정이 들어가고, 결과와 시간이 바뀌면 캘린더도 따라 바뀌어요.</p>
+        <div class="url"><input id="icsUrl" readonly aria-label="캘린더 구독 주소"><button type="button" id="copyIcs">주소 복사</button></div>
+      </div>
+      <div class="links" style="margin:0">
+        <a class="lbtn pri" id="gcal" target="_blank" rel="noopener">Google 캘린더에 추가</a>
+        <a class="lbtn" id="webcal">애플 캘린더</a>
+        <a class="lbtn" href="ssg-landers-2027.ics" download>파일 받기</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="mdT">
+  <div class="md" id="md">
+    <h3 id="mdT"></h3>
+    <div class="sub" id="mdS"></div>
+    <div class="sc">
+      <div class="side"><span id="mdE0"></span><b>랜더스</b><span class="big" id="vSS">-</span></div>
+      <span class="colon">:</span>
+      <div class="side"><span id="mdE"></span><b id="mdO"></b><span class="big" id="vOS">-</span></div>
+    </div>
+    <p class="stline" id="vST"></p>
+    <dl class="info" id="vInfo"></dl>
+    <label class="att"><input type="checkbox" id="att"> 이 경기 직관했어요 <small>(이 기기에만 저장돼요)</small></label>
+    <div class="act"><button type="button" id="cls">닫기</button></div>
+  </div>
+</div>
+
+<script>
+{
+const TEAMS={
+  'SSG':{a:'SSG',c:'#ce0e2d',n:'SSG 랜더스'},'롯데':{a:'L',c:'#0a2a5c',n:'롯데 자이언츠'},'두산':{a:'D',c:'#1b1846',n:'두산 베어스'},'한화':{a:'H',c:'#f25a14',n:'한화 이글스'},'KIA':{a:'KIA',c:'#d1102e',n:'KIA 타이거즈'},
+  '키움':{a:'K',c:'#7a1830',n:'키움 히어로즈'},'KT':{a:'KT',c:'#1a1a1a',n:'KT 위즈'},'NC':{a:'NC',c:'#2f5596',n:'NC 다이노스'},'LG':{a:'LG',c:'#b8124f',n:'LG 트윈스'},'삼성':{a:'S',c:'#1754a8',n:'삼성 라이온즈'}
+};
+const OPP=Object.keys(TEAMS).filter(t=>t!=='SSG');
+const VENUE={인천:'인천 SSG 랜더스필드',수원:'수원 KT 위즈파크',창원:'창원 NC 파크',사직:'부산 사직야구장',광주:'광주-기아 챔피언스 필드',잠실:'서울 잠실야구장',고척:'서울 고척스카이돔',대구:'대구 삼성 라이온즈 파크',대전:'대전 한화생명 볼파크'};
+const WD='일월화수목금토';
+const pad=n=>String(n).padStart(2,'0');
+const key=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const pdate=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const ls=(k,d)=>{try{return JSON.parse(localStorage.getItem(k)||'null')??d}catch(e){return d}};
+const lss=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const now=new Date(),TODAY=key(now),T0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+
+let Y=2027,GAMES=[],BYDAY={},BREAKS=[],R={},A=ls('ssg27-att',{}),LEAGUE=[],NEWS=[],WX={},LS=null,LAST=false,nf='all';
+let st=Object.assign({m:null,f:'all',v:'cal'},ls('ssg27-ui',{}));
+const saveUI=()=>lss('ssg27-ui',st);
+
+const em=(op,cls='',size)=>{const t=TEAMS[op]||{a:'?',c:'#777'},sz=size?`--s:${size}px;`:'';
+  return op==='SSG'?`<span class="em ssg ${cls}" style="${sz}" aria-hidden="true">SSG</span>`:`<span class="em ${cls}" style="${sz}--c:${t.c}" aria-hidden="true">${t.a}</span>`};
+const ssgEm=size=>em('SSG','',size);
+const outcome=g=>{const r=R[g.id];if(!r||!r.st)return null;if(r.st==='rain')return{k:'c',t:'취소'};const a=+r.ss,b=+r.os;const k=a>b?'w':a<b?'l':'d';return{k,t:`${{w:'승',l:'패',d:'무'}[k]} ${a}:${b}`}};
+const fmt=d=>`${d.getMonth()+1}/${d.getDate()}(${WD[d.getDay()]})`;
+const pass=g=>st.f==='all'||(st.f==='h')===g.h;
+const isBreak=d=>{const k=key(d);return BREAKS.find(b=>k>=b.from&&k<=b.to)};
+function tally(list){const t={w:0,l:0,d:0};for(const g of list){const o=outcome(g);if(o&&o.k!=='c')t[o.k]++}return t}
+const pct=t=>t.w+t.l?(t.w/(t.w+t.l)).toFixed(3).replace(/^0/,''):'-';
+const WXL=c=>c===0?'맑음':c<=2?'구름 조금':c===3?'흐림':c<=48?'안개':c<=57?'이슬비':c<=67?'비':c<=77?'눈':c<=82?'소나기':c<=86?'눈':'뇌우';
+
+function renderNext(){
+  const g=GAMES.find(g=>g.id>=TODAY&&!outcome(g));
+  const dd=GAMES.length?Math.ceil((GAMES[0].date-T0)/864e5):0;
+  if(!g){$('next').innerHTML='<div class="lab">발표된 일정의 경기가 모두 끝났어요</div><div class="when">잔여 일정은 별도 공지 예정</div>';return}
+  const r=R[g.id]||{},gd=Math.ceil((g.date-T0)/864e5),w=g.h&&WX[g.id];
+  const lab=dd>0?`<span>정규시즌 개막까지</span><span class="dday">D-${dd}</span>`:`<span>다음 경기</span><span class="dday">${gd<=0?'오늘':'D-'+gd}</span>`;
+  $('next').innerHTML=`<div class="lab">${lab}</div><div class="row">${ssgEm(48)}<span class="vs">vs</span>${em(g.op,'',48)}<div class="disp">${g.op}</div></div><div class="when">${Y}. ${g.date.getMonth()+1}. ${g.date.getDate()}. (${WD[g.date.getDay()]}) ${r.time?esc(r.time):'· 시간 미정'}</div><div class="where">${g.h?'홈':'원정'} · ${VENUE[g.v]}${r.tv?' · 중계 '+esc(r.tv):''}</div>${w?`<div class="wxl">랜더스필드 날씨 ${WXL(w.code)} · ${w.tmin}~${w.tmax}°C · 강수확률 <b>${w.pop??'-'}%</b></div>`:''}`;
+}
+function renderRec(){
+  if(LAST){const x=LS.standings.find(r=>r.t==='SSG'),h=LS.ssg.home,a=LS.ssg.away,ag=GAMES.filter(g=>A[g.id]),at=tally(ag);
+    $('rec').innerHTML=`
+  <div class="stat"><small>${LS.season} 시즌 전적</small><strong class="big">${x.w}승 ${x.l}패 ${x.d}무</strong></div>
+  <div class="stat"><small>${LS.season} 최종 순위</small><strong>${LS.standings.indexOf(x)+1}위</strong></div>
+  <div class="stat"><small>승률</small><strong>${(x.w/(x.w+x.l)).toFixed(3).replace(/^0/,'')}</strong></div>
+  <div class="stat"><small>홈 / 원정</small><strong>${h.w}-${h.l}-${h.d} / ${a.w}-${a.l}-${a.d}</strong></div>
+  <div class="stat"><small>마지막 연속</small><strong>${esc(x.sk)}</strong></div>
+  <div class="stat"><small>최근 10경기</small><strong>${esc(x.l10)}</strong></div>
+  <div class="stat"><small>내 직관 ${ag.length}경기</small><strong>${at.w}승 ${at.l}패 · ${pct(at)}</strong></div>`;return}
+  const all=tally(GAMES),hh=tally(GAMES.filter(g=>g.h)),aa=tally(GAMES.filter(g=>!g.h));
+  const done=GAMES.filter(g=>{const o=outcome(g);return o&&o.k!=='c'});
+  const last=done.slice(-5);const dots=[...last.map(g=>{const o=outcome(g);return `<span class="dot ${o.k}">${o.t[0]}</span>`}),...Array(5-last.length).fill('<span class="dot n">·</span>')].join('');
+  let streak='-';if(done.length){const k=outcome(done.at(-1)).k;let n=0;for(let i=done.length-1;i>=0&&outcome(done[i]).k===k;i--)n++;streak=`${n}${{w:'연승',l:'연패',d:'무'}[k]}`}
+  const ag=GAMES.filter(g=>A[g.id]),at=tally(ag);
+  const rk=STAND.find(x=>x.t==='SSG');
+  $('rec').innerHTML=`
+  <div class="stat"><small>시즌 전적</small><strong class="big">${all.w}승 ${all.l}패 ${all.d}무</strong></div>
+  <div class="stat"><small>리그 순위</small><strong>${rk&&rk.g?rk.rank+'위':'-'}</strong></div>
+  <div class="stat"><small>승률</small><strong>${pct(all)}</strong></div>
+  <div class="stat"><small>홈 / 원정</small><strong>${hh.w}-${hh.l}-${hh.d} / ${aa.w}-${aa.l}-${aa.d}</strong></div>
+  <div class="stat"><small>연속</small><strong>${streak}</strong></div>
+  <div class="stat"><small>최근 5경기</small><div class="dots">${dots}</div></div>
+  <div class="stat"><small>내 직관 ${ag.length}경기</small><strong>${at.w}승 ${at.l}패 · ${pct(at)}</strong></div>`;
+}
+function renderMonths(){
+  const ms=[...new Set(GAMES.map(g=>g.date.getMonth()+1))];
+  if(!ms.includes(st.m))st.m=ms.includes(now.getMonth()+1)&&now.getFullYear()===Y?now.getMonth()+1:ms[0];
+  $('months').innerHTML=ms.map(m=>`<button data-m="${m}" aria-pressed="${st.m===m}">${m}월</button>`).join('');
+  for(const b of document.querySelectorAll('#filter button'))b.setAttribute('aria-pressed',b.dataset.f===st.f);
+  for(const b of document.querySelectorAll('#view button'))b.setAttribute('aria-pressed',b.dataset.v===st.v);
+}
+function renderBoard(){
+  const m=st.m,mg=GAMES.filter(g=>g.date.getMonth()+1===m);
+  const t=tally(mg),hc=mg.filter(g=>g.h).length;
+  $('mtitle').innerHTML=`<span>${m}월</span> 경기`;
+  $('mstat').innerHTML=`총 <b>${mg.length}</b>경기 · 홈 <b>${hc}</b> · 원정 <b>${mg.length-hc}</b> · 이달 전적 <b>${t.w}승 ${t.l}패 ${t.d}무</b>`;
+  if(st.v==='cal'){
+    const first=new Date(Y,m-1,1),days=new Date(Y,m,0).getDate();
+    let h=[...WD].map(w=>`<div class="wd">${w}</div>`).join('');
+    for(let i=0;i<first.getDay();i++)h+='<div class="day empty"></div>';
+    for(let d=1;d<=days;d++){
+      const dt=new Date(Y,m-1,d),k=key(dt),g=BYDAY[k],td=k===TODAY?' today':'',br=isBreak(dt);
+      if(g){const o=outcome(g),r=R[g.id]||{};
+        h+=`<button class="day g ${g.h?'h':'a'}${pass(g)?'':' dim'}${td}" data-id="${g.id}" aria-label="${fmt(g.date)} ${g.h?'홈':'원정'} ${g.op}전 ${g.v}${o?' '+o.t:''}${A[g.id]?' 직관':''}"><span class="n">${d}</span>${A[g.id]?'<span class="tix">직관</span>':''}<span class="t">${em(g.op,'sm')}<span class="tag ${g.h?'h':'a'}">${g.h?'홈':'원정'}</span></span><span class="op">vs ${g.op}</span><span class="vn">${g.v}${r.time?' · '+esc(r.time):''}</span>${o?`<span class="res ${o.k}">${o.t}</span>`:''}</button>`;
+      }else if(br)h+=`<div class="day brk${td}"><span class="n">${d}</span><span class="bl">${esc(br.label)}</span></div>`;
+      else h+=`<div class="day${td}"><span class="n">${d}</span></div>`;
+    }
+    $('board').innerHTML=`<div class="cal">${h}</div>`;
+  }else{
+    const list=mg.filter(pass);
+    $('board').innerHTML=list.length?`<div class="list">${list.map(g=>{const o=outcome(g),r=R[g.id]||{};
+      const meta=[r.time,r.tv,r.wp&&'승 '+r.wp,r.lp&&'패 '+r.lp,r.mvp&&'MVP '+r.mvp].filter(Boolean).map(esc).join(' · ');
+      return `<button class="it ${g.h?'h':'a'}${g.id===TODAY?' today':''}" data-id="${g.id}"><span class="dt">${g.date.getMonth()+1}/${g.date.getDate()}<small>${WD[g.date.getDay()]}요일</small></span><span class="tg"><span class="tag ${g.h?'h':'a'}">${g.h?'홈':'원정'}</span></span><span class="who">${em(g.op)}<span><b>vs ${g.op}</b>${A[g.id]?'<span class="tix">직관</span>':''}<small>${VENUE[g.v]}</small>${meta?`<span class="meta">${meta}</span>`:''}${r.memo?`<span class="meta">“${esc(r.memo)}”</span>`:''}</span></span>${o?`<span class="res ${o.k}">${o.t}</span>`:'<span class="pend">경기 전</span>'}</button>`}).join('')}</div>`:'<div class="empty-msg">이 달에는 해당 경기가 없어요</div>';
+  }
+  const lastM=Math.max(...GAMES.map(g=>g.date.getMonth()+1));
+  $('more').innerHTML=m===lastM&&GAMES.length?`<div class="soon"><b>${GAMES.at(-1).date.getMonth()+1}월 ${GAMES.at(-1).date.getDate()}일 이후 일정은 발표 후 추가돼요</b>KBO가 잔여 일정을 공지하면 이 달력에 이어서 표시됩니다.</div>`:'';
+}
+function renderH2H(){
+  if(LAST){$('h2hS').textContent=`${LS.season} 시즌 상대 전적이에요. 2027 시즌 첫 경기가 끝나면 올해 전적으로 바뀌어요.`;
+    $('h2h').innerHTML=OPP.map(op=>{const t=LS.ssg.h2h[op]||{w:0,l:0,d:0},p=t.w+t.l+t.d,gs=GAMES.filter(g=>g.op===op),hc=gs.filter(g=>g.h).length;
+      const bar=p?`<i class="w" style="width:${t.w/p*100}%"></i><i class="d" style="width:${t.d/p*100}%"></i><i class="l" style="width:${t.l/p*100}%"></i>`:'';
+      return `<div class="hr">${em(op,'',40)}<div><b>${op}</b><small>${LS.season} 상대 전적 · 2027 일정 ${gs.length}경기 (홈 ${hc} · 원정 ${gs.length-hc})</small><div class="hbar">${bar}</div></div><div class="rec2">${t.w}-${t.l}-${t.d}<small><br>${pct(t)}</small></div></div>`}).join('');return}
+  $('h2hS').textContent='발표된 일정 기준이에요. 경기 결과가 들어오면 자동으로 채워져요.';
+  $('h2h').innerHTML=OPP.map(op=>{
+    const gs=GAMES.filter(g=>g.op===op),t=tally(gs),p=t.w+t.l+t.d,hc=gs.filter(g=>g.h).length;
+    const bar=p?`<i class="w" style="width:${t.w/p*100}%"></i><i class="d" style="width:${t.d/p*100}%"></i><i class="l" style="width:${t.l/p*100}%"></i>`:'';
+    return `<div class="hr">${em(op,'',40)}<div><b>${op}</b><small>${gs.length}경기 (홈 ${hc} · 원정 ${gs.length-hc}) · ${p}경기 진행</small><div class="hbar">${bar}</div></div><div class="rec2">${t.w}-${t.l}-${t.d}<small><br>${pct(t)}</small></div></div>`}).join('');
+}
+
+// ---------- 리그 순위 ----------
+let STAND=[];
+function leagueGames(){
+  // 리그 데이터 + SSG 경기는 overrides 로 고친 값을 우선
+  const out=[],ssgDates=new Set();
+  for(const g of LEAGUE){
+    if((g.home==='SSG'||g.away==='SSG')&&BYDAY[g.date]){ssgDates.add(g.date);const r=R[g.date];
+      if(r&&r.st==='end'){const sh=g.home==='SSG';out.push({...g,st:'end',hs:sh?r.ss:r.os,as:sh?r.os:r.ss});continue}
+      if(r&&r.st==='rain')continue;
+    }
+    out.push(g);
+  }
+  for(const id in R){const r=R[id],g=BYDAY[id];if(!g||ssgDates.has(id)||r.st!=='end')continue;
+    out.push(g.h?{date:id,home:'SSG',away:g.op,st:'end',hs:r.ss,as:r.os}:{date:id,home:g.op,away:'SSG',st:'end',hs:r.os,as:r.ss})}
+  return out.filter(g=>g.st==='end'&&TEAMS[g.home]&&TEAMS[g.away]&&Number.isFinite(+g.hs)&&Number.isFinite(+g.as)).sort((a,b)=>a.date.localeCompare(b.date));
+}
+function standings(games){
+  const T={};for(const t in TEAMS)T[t]={t,w:0,l:0,d:0,g:0,seq:[]};
+  for(const g of games){const h=T[g.home],a=T[g.away],hs=+g.hs,as=+g.as;
+    const r=hs>as?['w','l']:hs<as?['l','w']:['d','d'];h[r[0]]++;a[r[1]]++;h.g++;a.g++;h.seq.push(r[0]);a.seq.push(r[1])}
+  const L=Object.values(T);for(const x of L)x.p=x.w+x.l?x.w/(x.w+x.l):0;
+  L.sort((a,b)=>b.p-a.p||b.w-a.w||a.l-b.l);
+  const top=L[0];L.forEach((x,i)=>{x.rank=i&&x.p===L[i-1].p&&x.g?L[i-1].rank:i+1;x.gb=(top.w-x.w+x.l-top.l)/2});
+  return L;
+}
+function renderStandings(){
+  const games=leagueGames();STAND=standings(games);
+  LAST=!games.length&&!!LS;
+  if(LAST){
+    $('stdT').textContent=`${LS.season} KBO 순위`;$('trendT').textContent='SSG 순위 추이';
+    $('stdB').innerHTML=LS.standings.map((x,i)=>`<tr class="${x.t==='SSG'?'me':''}${i===4?' cut':''}"><td>${i+1}</td><td><span class="tm">${em(x.t,'',26)}${x.t}</span></td><td>${x.g}</td><td>${x.w}</td><td>${x.d}</td><td>${x.l}</td><td class="pct">${(x.w/(x.w+x.l)).toFixed(3).replace(/^0/,'')}</td><td>${x.gb==='0'?'-':esc(x.gb)}</td><td class="hide-s">${esc(x.l10)}</td><td class="hide-s">${esc(x.sk)}</td></tr>`).join('');
+    $('stdS').textContent=`${LS.season} 정규시즌 최종 순위 · ${LS.source}${LS.champion?` · 한국시리즈 우승 ${LS.champion}`:''}. 2027 시즌 첫 경기가 끝나면 올해 순위로 바뀌어요.`;
+    trendPts=[];$('trendBox').innerHTML='<div class="empty">2027 시즌이 시작되면 날짜별 SSG 순위가 그래프로 그려져요.</div>';
+    return;
+  }
+  $('stdT').textContent='KBO 순위';
+  const anyG=games.length>0;
+  $('stdB').innerHTML=STAND.map((x,i)=>{
+    const l10=x.seq.slice(-10),c={w:0,d:0,l:0};l10.forEach(k=>c[k]++);
+    let sk='-';if(x.seq.length){const k=x.seq.at(-1);let n=0;for(let j=x.seq.length-1;j>=0&&x.seq[j]===k;j--)n++;sk=n+{w:'승',l:'패',d:'무'}[k]}
+    return `<tr class="${x.t==='SSG'?'me':''}${i===4?' cut':''}"><td>${anyG?x.rank:'-'}</td><td><span class="tm">${em(x.t,'',26)}${x.t}</span></td><td>${x.g}</td><td>${x.w}</td><td>${x.d}</td><td>${x.l}</td><td class="pct">${x.g?x.p.toFixed(3).replace(/^0/,''):'-'}</td><td>${anyG?(x.gb?String(x.gb):'-'):'-'}</td><td class="hide-s">${l10.length?`${c.w}승${c.d}무${c.l}패`:'-'}</td><td class="hide-s">${sk}</td></tr>`}).join('');
+  const lastD=games.at(-1)?.date;
+  $('stdS').textContent=anyG?`${pdate(lastD).getMonth()+1}월 ${pdate(lastD).getDate()}일 경기까지 반영 · 점선 위가 가을야구 진출권(5위)이에요.`:'개막 후 첫 경기가 끝나면 순위가 채워져요. 점선 위가 가을야구 진출권(5위)이에요.';
+  // SSG 순위 추이
+  const dates=[...new Set(games.map(g=>g.date))];
+  const pts=[];for(const d of dates){const L=standings(games.filter(g=>g.date<=d));const me=L.find(x=>x.t==='SSG');if(me.g)pts.push({d,r:me.rank})}
+  drawTrend(pts);
+}
+let trendPts=[];
+function drawTrend(pts){
+  trendPts=pts;const box=$('trendBox');
+  if(pts.length<2){box.innerHTML='<div class="empty">경기가 쌓이면 날짜별 SSG 순위가 그래프로 그려져요.</div>';return}
+  if(!box.querySelector('svg'))box.innerHTML='<svg role="img" aria-label="SSG 날짜별 리그 순위 그래프"></svg>';
+  const svg=box.querySelector('svg'),W=svg.clientWidth||600,H=180,pl=28,pr=12,pt=10,pb=22;
+  const x=i=>pl+(W-pl-pr)*(pts.length===1?0:i/(pts.length-1)),y=r=>pt+(H-pt-pb)*(r-1)/9;
+  let g=`<rect x="${pl}" y="${y(1)}" width="${W-pl-pr}" height="${y(5.5)-y(1)}" fill="var(--brand-soft)"/>`;
+  for(const r of[1,3,5,7,10])g+=`<text x="${pl-8}" y="${y(r)+4}" text-anchor="end" font-size="11" fill="var(--fg3)">${r}</text><line x1="${pl}" x2="${W-pr}" y1="${y(r)}" y2="${y(r)}" stroke="var(--line3)"/>`;
+  g+=`<line x1="${pl}" x2="${W-pr}" y1="${y(5.5)}" y2="${y(5.5)}" stroke="var(--gold-fill)" stroke-dasharray="4 4"/>`;
+  const months=new Set();pts.forEach((p,i)=>{const m=+p.d.slice(5,7);if(!months.has(m)){months.add(m);g+=`<text x="${x(i)}" y="${H-6}" font-size="11" fill="var(--fg3)" text-anchor="${i?'middle':'start'}">${m}월</text>`}});
+  g+=`<polyline fill="none" stroke="var(--brand)" stroke-width="2.5" stroke-linejoin="round" points="${pts.map((p,i)=>`${x(i).toFixed(1)},${y(p.r).toFixed(1)}`).join(' ')}"/>`;
+  const l=pts.at(-1);g+=`<circle cx="${x(pts.length-1)}" cy="${y(l.r)}" r="4.5" fill="var(--brand)"/><text x="${x(pts.length-1)-8}" y="${y(l.r)-9}" text-anchor="end" font-size="12" font-weight="600" fill="var(--brand)">${l.r}위</text>`;
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=g;
+}
+const trendRO=new ResizeObserver(()=>{if(trendPts.length>1)drawTrend(trendPts)});
+
+// ---------- 소식 ----------
+function renderNews(){
+  for(const b of document.querySelectorAll('#nf button'))b.setAttribute('aria-pressed',b.dataset.n===nf);
+  const list=NEWS.filter(n=>nf==='all'||n.kind===nf).slice(0,8);
+  $('news').innerHTML=list.length?list.map(n=>{const d=new Date(n.date);const ds=isNaN(d)?'':`${d.getMonth()+1}/${d.getDate()} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
+    return `<li><a href="${esc(n.link)}" target="_blank" rel="noopener noreferrer"><span class="kd ${n.kind}">${n.kind==='video'?'영상':'뉴스'}</span><span class="nt">${esc(n.title)}</span><span class="nm">${esc(n.source)}${ds?' · '+ds:''}</span></a></li>`}).join(''):'<li class="news-empty">아직 소식이 없어요. 하루 두 번 자동으로 모아요.</li>';
+}
+
+// ---------- 구장 ----------
+function renderPark(){
+  const days=Object.keys(WX).sort().filter(d=>d>=TODAY).slice(0,10);
+  $('wx').innerHTML=days.length?days.map(d=>{const w=WX[d],dt=pdate(d),g=BYDAY[d];const hg=g&&g.h;
+    return `<div class="${hg?'g':''}"><b>${dt.getMonth()+1}/${dt.getDate()}(${WD[dt.getDay()]})</b><div class="c">${WXL(w.code)}</div>${w.tmin}~${w.tmax}°<div class="p${w.pop>=60?' hi':''}">비 ${w.pop??'-'}%</div>${hg?`<span class="vs">vs ${g.op}</span>`:''}</div>`}).join(''):'<div style="grid-column:1/-1">예보를 불러오지 못했어요.</div>';
+}
+
+// ---------- 구독 ----------
+function renderSub(){
+  const u=new URL('ssg-landers-2027.ics',location.href);
+  $('icsUrl').value=u.href;
+  const wc='webcal://'+u.host+u.pathname;
+  $('webcal').href=wc;$('gcal').href='https://calendar.google.com/calendar/r?cid='+encodeURIComponent(wc);
+}
+$('copyIcs').addEventListener('click',async()=>{const b=$('copyIcs');try{await navigator.clipboard.writeText($('icsUrl').value);b.textContent='복사했어요'}catch(e){$('icsUrl').select();b.textContent='직접 복사해 주세요'}setTimeout(()=>b.textContent='주소 복사',2000)});
+
+function render(){renderStandings();renderNext();renderRec();renderMonths();renderBoard();renderH2H();renderPark()}
+
+// ---------- 상세 보기 ----------
+let cur=null;
+function openG(id){
+  const g=BYDAY[id];if(!g)return;cur=g;const r=R[id]||{},o=outcome(g);
+  $('mdT').textContent=`${fmt(g.date)} vs ${g.op}`;
+  $('mdS').textContent=`${g.h?'홈':'원정'} · ${VENUE[g.v]}`;
+  $('mdE0').outerHTML=ssgEm(48).replace('<span ','<span id="mdE0" ');
+  $('mdE').outerHTML=em(g.op,'',48).replace('<span ','<span id="mdE" ');
+  $('mdO').textContent=g.op;
+  const end=r.st==='end';
+  $('vSS').textContent=end?r.ss:'-';$('vOS').textContent=end?r.os:'-';
+  $('vST').innerHTML=o?`<span class="res ${o.k}">${o.k==='c'?'경기 취소':{w:'승리',l:'패배',d:'무승부'}[o.k]}</span>`:'경기 전';
+  const w=g.h&&WX[id];
+  const rows=[['경기 시간',r.time||'미정'],['중계',r.tv],['날씨',w&&`${WXL(w.code)} · ${w.tmin}~${w.tmax}°C · 강수확률 ${w.pop}%`],['승리 투수',r.wp],['패전 투수',r.lp],['MVP',r.mvp],['메모',r.memo]].filter(x=>x[1]);
+  $('vInfo').innerHTML=rows.map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('');
+  $('att').checked=!!A[id];
+  $('ov').classList.add('on');setTimeout(()=>$('cls').focus(),30);
+}
+function close(){$('ov').classList.remove('on');cur=null}
+$('board').addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b)openG(b.dataset.id)});
+$('cls').addEventListener('click',close);
+$('ov').addEventListener('click',e=>{if(e.target===$('ov'))close()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&cur)close()});
+$('att').addEventListener('change',()=>{if(!cur)return;if($('att').checked)A[cur.id]=1;else delete A[cur.id];lss('ssg27-att',A);renderRec();renderBoard()});
+$('months').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.m=+b.dataset.m;saveUI();renderMonths();renderBoard()});
+$('filter').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.f=b.dataset.f;saveUI();renderMonths();renderBoard()});
+$('view').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.v=b.dataset.v;saveUI();renderMonths();renderBoard()});
+$('nf').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;nf=b.dataset.n;renderNews()});
+addEventListener('keydown',e=>{if(cur||/INPUT|TEXTAREA/.test(e.target.tagName))return;const ms=[...new Set(GAMES.map(g=>g.date.getMonth()+1))],i=ms.indexOf(st.m);
+  if(e.key==='ArrowLeft'&&i>0){st.m=ms[i-1];saveUI();renderMonths();renderBoard()}if(e.key==='ArrowRight'&&i<ms.length-1){st.m=ms[i+1];saveUI();renderMonths();renderBoard()}});
+
+// ---------- 데이터 불러오기 ----------
+const clip=(v,n)=>String(v??'').trim().slice(0,n);
+function norm(v){if(!v||typeof v!=='object')return null;const o={};
+  if(v.st==='end'||v.st==='rain'||v.st==='')o.st=v.st;
+  if(v.ss!==undefined&&v.ss!==null&&v.ss!==''&&Number.isFinite(+v.ss))o.ss=+v.ss;if(v.os!==undefined&&v.os!==null&&v.os!==''&&Number.isFinite(+v.os))o.os=+v.os;
+  if(/^\d{2}:\d{2}$/.test(v.time||''))o.time=v.time;
+  for(const[k,n]of[['tv',20],['wp',20],['lp',20],['mvp',20],['memo',200]])if(v[k])o[k]=clip(v[k],n);
+  return o}
+// 실제 날씨: 사이트에서 바로 Open-Meteo 예보를 받아요 (실패하면 data/weather.json)
+async function liveWeather(){
+  try{const c=new AbortController(),t=setTimeout(()=>c.abort(),6000);
+    const r=await fetch('https://api.open-meteo.com/v1/forecast?latitude=37.4370&longitude=126.6932&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FSeoul&forecast_days=10',{signal:c.signal});clearTimeout(t);
+    if(!r.ok)return null;const d=(await r.json()).daily;if(!d?.time)return null;const o={};
+    d.time.forEach((k,i)=>{o[k]={code:d.weather_code[i],tmax:Math.round(d.temperature_2m_max[i]),tmin:Math.round(d.temperature_2m_min[i]),pop:d.precipitation_probability_max[i]}});return o}
+  catch(e){return null}}
+async function getJSON(u){try{const r=await fetch(u+'?t='+Date.now(),{cache:'no-store'});return r.ok?await r.json():null}catch(e){return null}}
+(async()=>{
+  const [sch,lg,man,nw,wx,last,live]=await Promise.all([...['data/schedule.json','data/league.json','data/overrides.json','data/news.json','data/weather.json','data/lastseason.json'].map(getJSON),liveWeather()]);
+  if(!sch){$('sync').textContent='일정을 불러오지 못했어요. 잠시 후 새로고침해 주세요.';return}
+  Y=sch.season||2027;BREAKS=sch.breaks||[];
+  for(const s of sch.series||[]){if(!TEAMS[s.opp]||!VENUE[s.venue])continue;for(let d=pdate(s.from);d<=pdate(s.to);d.setDate(d.getDate()+1)){const g={id:key(d),date:new Date(d),h:!!s.home,op:s.opp,v:s.venue};if(!BYDAY[g.id]){GAMES.push(g);BYDAY[g.id]=g}}}
+  GAMES.sort((a,b)=>a.id.localeCompare(b.id));
+  LEAGUE=Object.values(lg?.games||{}).filter(g=>g&&/^\d{4}-\d{2}-\d{2}$/.test(g.date||''));
+  // SSG 결과: 리그 데이터에서 → overrides 로 덮어쓰기
+  const nr={};
+  for(const g of LEAGUE){if(!BYDAY[g.date]||(g.home!=='SSG'&&g.away!=='SSG'))continue;const sh=g.home==='SSG',o={};
+    if(/^\d{2}:\d{2}$/.test(g.time||''))o.time=g.time;
+    if(g.st==='rain')o.st='rain';else if(g.st==='end'&&Number.isFinite(+g.hs)&&Number.isFinite(+g.as)){o.st='end';o.ss=+(sh?g.hs:g.as);o.os=+(sh?g.as:g.hs)}
+    nr[g.date]={...(nr[g.date]||{}),...o}}
+  for(const[id,v]of Object.entries(man?.games||{})){if(!BYDAY[id])continue;const o=norm(v);if(o)nr[id]={...(nr[id]||{}),...o}}
+  for(const id in nr){const o=nr[id];if(o.st==='end'&&!(Number.isFinite(o.ss)&&Number.isFinite(o.os)))o.st=''}
+  R=nr;
+  NEWS=(nw?.items||[]).filter(n=>n&&/^https:\/\//.test(n.link||'')&&n.title);
+  WX=live||wx?.days||{};
+  $('wxS').textContent=live?'예보 출처: Open-Meteo · 지금 받은 예보예요.':`예보 출처: Open-Meteo${wx?.updated?` · ${new Date(wx.updated).getMonth()+1}/${new Date(wx.updated).getDate()} ${pad(new Date(wx.updated).getHours())}시 기준`:''}`;
+  if(last&&Array.isArray(last.standings)&&last.standings.length===10&&last.ssg)LS=last;
+  render();renderNews();renderSub();
+  const svgBox=$('trendBox');trendRO.observe(svgBox);
+  const up=lg?.updated?new Date(lg.updated):null;
+  $('sync').textContent=up&&!isNaN(up)?`경기 결과는 매일 밤 자동으로 업데이트돼요. 마지막 업데이트: ${up.getMonth()+1}/${up.getDate()} ${pad(up.getHours())}:${pad(up.getMinutes())}`:'경기 결과는 시즌 중 매일 밤 자동으로 업데이트돼요.';
+  $('newsS').textContent=nw?.updated?`구단 유튜브와 뉴스 헤드라인 · ${new Date(nw.updated).getMonth()+1}/${new Date(nw.updated).getDate()} 업데이트`:'구단 유튜브와 뉴스 헤드라인이에요.';
+})();
+}
+</script>
+</body>
+</html>
