@@ -149,7 +149,12 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,label:focus-with
 .dots{display:flex;gap:4px;margin-top:4px}
 .dot{width:22px;height:22px;border-radius:9999px;display:grid;place-items:center;font-size:11px;line-height:14px;font-weight:600;color:#fff}
 .dot.w{background:var(--brand)}.dot.l{background:var(--loss)}.dot.d{background:var(--gold-fill);color:#171719}.dot.n{background:var(--fill);color:var(--fg4)}
-@media(max-width:600px){.stat{flex:1 1 40%;padding:8px 10px}}
+.stat{min-width:0}
+.ha i{font-style:normal;color:var(--fg4)}
+@media(max-width:600px){.stat{flex:1 1 40%;padding:8px 10px}
+.ha span{display:block}.ha i{display:none}
+.ha span::before{font-size:13px;font-weight:500;color:var(--fg3);margin-right:6px}
+.ha span:first-child::before{content:"홈"}.ha span:last-of-type::before{content:"원정"}}
 
 /* 컨트롤 바 */
 .bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg2) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);margin-top:12px}
@@ -431,7 +436,7 @@ function renderRec(){
   <div class="stat"><small>${LS.season} 시즌 전적</small><strong class="big">${x.w}승 ${x.l}패 ${x.d}무</strong></div>
   <div class="stat"><small>${LS.season} 최종 순위</small><strong>${LS.standings.indexOf(x)+1}위</strong></div>
   <div class="stat"><small>승률</small><strong>${(x.w/(x.w+x.l)).toFixed(3).replace(/^0/,'')}</strong></div>
-  <div class="stat"><small>홈 / 원정</small><strong>${h.w}-${h.l}-${h.d} / ${a.w}-${a.l}-${a.d}</strong></div>
+  <div class="stat"><small>홈 / 원정</small><strong class="ha"><span>${h.w}-${h.l}-${h.d}</span><i> / </i><span>${a.w}-${a.l}-${a.d}</span></strong></div>
   <div class="stat"><small>마지막 연속</small><strong>${esc(x.sk)}</strong></div>
   <div class="stat"><small>최근 10경기</small><strong>${esc(x.l10)}</strong></div>
   <div class="stat"><small>내 직관 ${ag.length}경기</small><strong>${at.w}승 ${at.l}패 · ${pct(at)}</strong></div>`;return}
@@ -445,7 +450,7 @@ function renderRec(){
   <div class="stat"><small>시즌 전적</small><strong class="big">${all.w}승 ${all.l}패 ${all.d}무</strong></div>
   <div class="stat"><small>리그 순위</small><strong>${rk&&rk.g?rk.rank+'위':'-'}</strong></div>
   <div class="stat"><small>승률</small><strong>${pct(all)}</strong></div>
-  <div class="stat"><small>홈 / 원정</small><strong>${hh.w}-${hh.l}-${hh.d} / ${aa.w}-${aa.l}-${aa.d}</strong></div>
+  <div class="stat"><small>홈 / 원정</small><strong class="ha"><span>${hh.w}-${hh.l}-${hh.d}</span><i> / </i><span>${aa.w}-${aa.l}-${aa.d}</span></strong></div>
   <div class="stat"><small>연속</small><strong>${streak}</strong></div>
   <div class="stat"><small>최근 5경기</small><div class="dots">${dots}</div></div>
   <div class="stat"><small>내 직관 ${ag.length}경기</small><strong>${at.w}승 ${at.l}패 · ${pct(at)}</strong></div>`;
