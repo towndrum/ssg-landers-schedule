@@ -28,10 +28,16 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
         with:
-          node-version: 20
+          fetch-depth: 0
+      - name: 최신 내용 받기
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
       - name: 데이터 받기
         env:
           SPORTSDB_KEY: ${{ secrets.SPORTSDB_KEY }}
@@ -46,5 +52,6 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -m "자동 업데이트: 경기 결과·소식·날씨"
+            git pull --rebase origin main
             git push
           fi
