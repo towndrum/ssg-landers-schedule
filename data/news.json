@@ -30,13 +30,6 @@
   },
   {
    "kind": "news",
-   "title": "SSG 랜더스, '2027 코치진' 확정…홍세완 합류·벤치 코치 신설",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vVmdvYWtkcy11clZRa1FTd1ZDR05mRmMyQ19HekZmWXBVMU5aUUlmUUY4TkxHalpXeVVHT3BvQ3hYN0lOSGJxenkxdkNkNDhEN2RHeW8tUmRscWJIZ253V1BOSk1jakU?oc=5",
-   "source": "청년일보",
-   "date": "2026-12-18T05:01:03.000Z"
-  },
-  {
-   "kind": "news",
    "title": "SSG랜더스, 내년 3월 20일 문학서 롯데와 개막 2연전",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yc05QRWlZemNma1ZMbU9GY1pQQVlzQktmenlJVE45NnVOMXcyRXdTV2VOX1FXa2h3aGllY1NLbWZta1hVa3A4X0xCdTByZXNRMjRoVkhtNjdVak41VHlpcC1ON3g0cnZ1RTFhVFhPYlU?oc=5",
    "source": "인천투데이",
@@ -51,10 +44,10 @@
   },
   {
    "kind": "news",
-   "title": "[공식발표] '308억 타자' 홈구장에서 데뷔한다! '이동욱호' 첫 경기 대격돌…류지현 감독, '대체구장'에서 친정 만난다",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZRVRXbmpuWWcxMnNOTVNGTTJZbHlhU0xyY3VBLWsxN0o2TUJwVzBpdmd2eVZWRjFoRExYWmFVUkVuU1d0RFR3elFBcFNaeExyN2Z5RDJYanVna3piSlJqNUJnUWUzLXg0OURvRGJfbEhUcGh5anhITnh1a012UQ?oc=5",
-   "source": "스포츠조선",
-   "date": "2026-12-18T04:05:56.000Z"
+   "title": "[오피셜] 308억 구자욱, 삼성과 4월 16일에 처음 만난다! KBO 2027시즌 3월 20일 개막 확정…올스타전은 7월 3일",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90dkZXajlubmZVcnNqbkx5VDVOa3Q0WlpkMVNzeDk4eG9LWUVZSjhNM0w3R2RvdXN2UUVBMmhkT1RxTXF3TmVRdXhmQWhNVk1JTlByTnln?oc=5",
+   "source": "네이트",
+   "date": "2026-12-18T04:17:00.000Z"
   },
   {
    "kind": "news",
@@ -62,6 +55,13 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xU2hyOG5oLUdZeDRfQ3ZZd1hwTFI2QkRYWU9FOFZsWGN1X1lJTUU0eTFRdkVfVEJDeVNJd0xOTUlhUUI0UFBDX0ZSTk5hNEhmQWpwUzBmWmwzd0d5cVlMYUdLTjhzX0NnSFE?oc=5",
    "source": "금강일보",
    "date": "2026-12-18T02:36:12.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "'308억 구자욱 영입→FA 철수' 잘 지키는 게 전력강화, SSG '부상 관리 전담부서'까지 꾸렸다",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yWE9DbVNvVXk2YVhCZjF6b3NUNnNxRTIyTXFWV210SERjdG41eXA1Vk9lS3BSa3h5Z0Zvc1p2N2tfUWdOSjg3ZURzSnU5WXhVQXltSUVITnJRQjBWeEpxUDl4cDNrVnpvZVHSAW9BVV95cUxObjNXdmluNkt5bVU2S3FJVTdna0RRdWs0N012eExPcFp3U05MVEhxelllcXFaTmJDdXRmaWh2UmFoTUVaLVlzbnRZZ2tLNWNubWo0SmlOSVl0eHFtMTRfU3A1czI1aDFFb2w3aWJqV1U?oc=5",
+   "source": "머니투데이",
+   "date": "2026-12-18T02:01:12.000Z"
   },
   {
    "kind": "news",
@@ -141,5 +141,5 @@
    "date": "2026-12-10T02:01:21.000Z"
   }
  ],
- "updated": "2026-12-18T13:26:27.171Z"
+ "updated": "2026-12-18T13:33:14.251Z"
 }
