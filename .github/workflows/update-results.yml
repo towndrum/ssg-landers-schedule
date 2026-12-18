@@ -1,0 +1,50 @@
+name: 결과·소식·날씨 자동 업데이트
+
+on:
+  schedule:
+    # 시간은 UTC 기준이에요 (한국 시간 = UTC + 9시간)
+    # 경기 결과: 3~8월 매일 밤 22:10, 23:10, 다음 날 00:40 (한국 시간)
+    - cron: '10 13 * 3-8 *'
+    - cron: '10 14 * 3-8 *'
+    - cron: '40 15 * 3-8 *'
+    # 소식·날씨: 일 년 내내 매일 아침 8:20, 오후 4:20 (한국 시간)
+    - cron: '20 23 * * *'
+    - cron: '20 7 * * *'
+  workflow_dispatch:
+    inputs:
+      days_back:
+        description: '며칠 전 경기까지 다시 받을까요? (놓친 날 보충용)'
+        required: false
+        default: '3'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: 데이터 받기
+        env:
+          SPORTSDB_KEY: ${{ secrets.SPORTSDB_KEY }}
+          DAYS_BACK: ${{ github.event.inputs.days_back || '3' }}
+        run: node scripts/update-data.mjs
+      - name: 바뀐 내용 저장
+        run: |
+          git add data ssg-landers-2027.ics
+          if git diff --cached --quiet; then
+            echo "바뀐 내용이 없어요"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "자동 업데이트: 경기 결과·소식·날씨"
+            git push
+          fi
