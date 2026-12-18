@@ -1,19 +1,11 @@
 {
- "updated": "2026-12-18T13:13:00Z",
  "items": [
   {
    "kind": "news",
    "title": "외부 FA 영입 직격타…SSG·KIA 외야, 기존 자원 생존 경쟁 비상",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaFE0T0NZTWFnN29MdENfN1VEMWxtVTJmUDlLbEtWWExWOG0zNHZLdW8zQXBTdjdMM2dsdEZRVUhjU0tkUXVTYURoamxZaHlMN01GOTI3eEc1WVM3cTZ0dnBsbGtGdXhRMnQtaXpBVWRZQmVlc0hHV2pCME1ZazI2UjNJUDYwMVd0OGxoSHpDTzdDczVWZHA4VWV4ekI3TEtqNnF0QzBVeEJ6M3hvNnZyNlNxTFhqc1ZzZG9tZm03TE55QWZrclJiaGhLZ19aZw?oc=5",
    "source": "데일리안",
-   "date": "2026-12-18T10:19:00Z"
-  },
-  {
-   "kind": "news",
-   "title": "`구원매치` SSG 구자욱-삼성 원태인 FA 이적·잔류 후 내년 4월 16일 첫 만남",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10Q1RPNG5BUzA2VDdOYi1kVHdZX1VmV2ZfVGRtenRmN2drbnZVZ3lycHhQSV9TUEVNUE1DeXhKX0NWWVpmZ2hMQXExYXQtSkRRc2lGUnU5RmZyekFWVGgzYQ?oc=5",
-   "source": "마이데일리",
-   "date": "2026-12-18T09:05:53Z"
+   "date": "2026-12-18T10:19:00.000Z"
   },
   {
    "kind": "video",
@@ -24,52 +16,94 @@
   },
   {
    "kind": "news",
-   "title": "SSG 랜더스, '2027 코치진' 확정…홍세완 합류·벤치 코치 신설",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vVmdvYWtkcy11clZRa1FTd1ZDR05mRmMyQ19HekZmWXBVMU5aUUlmUUY4TkxHalpXeVVHT3BvQ3hYN0lOSGJxenkxdkNkNDhEN2RHeW8tUmRscWJIZ253V1BOSk1jakU?oc=5",
-   "source": "청년일보",
-   "date": "2026-12-18T05:01:03Z"
+   "title": "[공식발표] SSG랜더스 2027시즌 코치진 개편...조동화 벤치코치·김성현 1루 주루-작전코치 등 구축",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4NjI3VGFPTEY0aFQxbXc0TTFpTS1IR2l4aC1UYl9aMTJOUDdDOXdHVHdzS091bml5Q0dVY3lMTDZTTTFQN3pYaGJxWEl6NVkyUEY1eFhBSTc3d3I5bzVzUw?oc=5",
+   "source": "마이데일리",
+   "date": "2026-12-18T08:32:00.000Z"
   },
   {
    "kind": "news",
-   "title": "[오피셜] 308억 구자욱, 삼성과 4월 16일에 처음 만난다! KBO 2027시즌 3월 20일 개막 확정…올스타전은 7월 3일",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90dkZXajlubmZVcnNqbkx5VDVOa3Q0WlpkMVNzeDk4eG9LWUVZSjhNM0w3R2RvdXN2UUVBMmhkT1RxTXF3TmVRdXhmQWhNVk1JTlByTnln?oc=5",
-   "source": "네이트",
-   "date": "2026-12-18T04:17:00Z"
+   "title": "눈물로 떠났던 구자욱, 5월 11일 대구 돌아온다…FA 이적생들의 '친정 더비'는 언제?",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RbWVfUWxERTBWbFJ5dFYyak1YT2ZRN25PVUlzV2FScFljNnpXWkVjdDAtSVpJeTJEaU5pU3JGOHdJbDhYc0MzaS1jOTlOU0otVncyUFFsVGFfcjQ?oc=5",
+   "source": "일간스포츠",
+   "date": "2026-12-18T07:02:00.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "SSG 랜더스, '2027 코치진' 확정…홍세완 합류·벤치 코치 신설",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vVmdvYWtkcy11clZRa1FTd1ZDR05mRmMyQ19HekZmWXBVMU5aUUlmUUY4TkxHalpXeVVHT3BvQ3hYN0lOSGJxenkxdkNkNDhEN2RHeW8tUmRscWJIZ253V1BOSk1jakU?oc=5",
+   "source": "청년일보",
+   "date": "2026-12-18T05:01:03.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "SSG랜더스, 내년 3월 20일 문학서 롯데와 개막 2연전",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yc05QRWlZemNma1ZMbU9GY1pQQVlzQktmenlJVE45NnVOMXcyRXdTV2VOX1FXa2h3aGllY1NLbWZta1hVa3A4X0xCdTByZXNRMjRoVkhtNjdVak41VHlpcC1ON3g0cnZ1RTFhVFhPYlU?oc=5",
+   "source": "인천투데이",
+   "date": "2026-12-18T04:36:01.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "2027 프로야구 3월 20일 개막⋯정규시즌 경기 일정은?",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hdkw0eEl0WVNxbzJsUGY1TU1nVmhEUnFsVHlQaEJFTkdKa25zSkJLbXh5THV6ejhXS2VYN1k2alduUEk4alg5OS02WjJVc1lvSS04WQ?oc=5",
+   "source": "이투데이",
+   "date": "2026-12-18T04:24:00.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "[공식발표] '308억 타자' 홈구장에서 데뷔한다! '이동욱호' 첫 경기 대격돌…류지현 감독, '대체구장'에서 친정 만난다",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZRVRXbmpuWWcxMnNOTVNGTTJZbHlhU0xyY3VBLWsxN0o2TUJwVzBpdmd2eVZWRjFoRExYWmFVUkVuU1d0RFR3elFBcFNaeExyN2Z5RDJYanVna3piSlJqNUJnUWUzLXg0OURvRGJfbEhUcGh5anhITnh1a012UQ?oc=5",
+   "source": "스포츠조선",
+   "date": "2026-12-18T04:05:56.000Z"
   },
   {
    "kind": "news",
    "title": "SSG 선수단이 직접 선택했다… 2027시즌 새 주장 최정",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xU2hyOG5oLUdZeDRfQ3ZZd1hwTFI2QkRYWU9FOFZsWGN1X1lJTUU0eTFRdkVfVEJDeVNJd0xOTUlhUUI0UFBDX0ZSTk5hNEhmQWpwUzBmWmwzd0d5cVlMYUdLTjhzX0NnSFE?oc=5",
    "source": "금강일보",
-   "date": "2026-12-18T02:36:12Z"
+   "date": "2026-12-18T02:36:12.000Z"
   },
   {
    "kind": "news",
    "title": "프로야구 SSG, 조동화 벤치코치 선임…봉중근·이명기 코치 1군 합류",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxX3hKNWR2c3R5cDEycHNGbE1ZaW81VFptbGdfczUtRGk1eVZkdHVUMnZBOWdhRnRva2ZuM0RORjFabzdDb1pjNFZxbTl4WmExRjJVb3A2LUF3VWxCcGptS9IBeEFVX3lxTE9tXzIwM1ozdHlvRkJhNllpMmVnOVdYUE1lRWlVOVNEVVNXZkxmUUNhLXk2MzdWR0szbDZRelR0SGRoNWVuYldGNGhHdlNxOXk1aEhYamRfSXg3bmwyZzJMWjQ5QWhjQ3JpU3hfbEh1LW5aOWFWRVJHRw?oc=5",
    "source": "뉴시스",
-   "date": "2026-12-18T01:22:13Z"
+   "date": "2026-12-18T01:22:13.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "SSG 선수 21명, 일일 산타 변신해 인천 아동 400명에 6500만 원 전했다",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04d0Nra3Q2X3BRRGpId1FlREo5cVhNMzA4TDlkTnNZQzgwWUdXX29HRFFIaC1FVnc2QktWbDRYR3NlUi1NY1RXRVpLb0VWMWRQTzQzdXp3?oc=5",
+   "source": "위키트리",
+   "date": "2026-12-18T01:00:00.000Z"
   },
   {
    "kind": "news",
    "title": "산타로 변신한 SSG 선수단, 인천 아동들에게 따뜻한 연말을",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZVHhlcS1hVjhBa2h5S1JsRE5Fd18wcjZVZ01TSXVIam9fRDkyUmd0WlJHVU5Bb3Z0akNZSnctUnc2d0F0Tzd4S1lXSTNWLUhsMVZVemxSa0dDOTVRdUZzU1VR?oc=5",
    "source": "스포츠월드",
-   "date": "2026-12-18T00:00:00Z"
+   "date": "2026-12-18T00:00:00.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "산타로 변신한 SSG랜더스 선수들…인천 아동 400명에 따뜻한 나눔",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45TjB0czdscHUxZTFoYmVYemJKOENDaV9ENTZBTFRxcVJYLXcyQVhnUkJ2ckx2Y3VNSldrcGhYYWtmUk9hT0d2UFIwMjBMNndfTU1JNDVaTUpkSGM?oc=5",
+   "source": "경기일보",
+   "date": "2026-12-17T07:27:13.000Z"
   },
   {
    "kind": "news",
    "title": "김광현·최정 산타 변신…SSS, 인천 아동에 기부금·선물 전달",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Db1JHZ1BFdzRyQWlrM1lqTVZ5Smt0WHY2V1l5VUtnaHJWZ0JqYnJjb050YUNwa0RiczFEOEVMdVo5UmlGdmo1RndfUXZHRF9GWWhtV2lrRVBFWmxpSWtmYdIBeEFVX3lxTE45d2owUENfSFd3VmtkRHhvYllma05hNlU4VDAtLXlEVER5UmZtVkRtelEwWG5EcThqaFN1WXFOLVBaV3ZUM0Y5UTFuX1ltNmNpQkg2ZGJ3V3VDQWZ0VXBJZ1pCSHR6dnhvVWh6MU02V3JZSW5pSDR6Mg?oc=5",
    "source": "뉴시스",
-   "date": "2026-12-17T05:07:43Z"
+   "date": "2026-12-17T05:07:43.000Z"
   },
   {
    "kind": "news",
    "title": "인천 SSG랜더스 청라돔 공정률 60%인데···지하철 연결 '하세월'",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TX2FRVXJBOEFGUXJCRC1HNmwtc3VGVXdhSTE2cEo1b2NJNnpydlhYN25VQVR3MmZYT0NiNXRMOFFTckFSLXZiSE9lby1DSTVwa2Q3SHN3ajRVeUk5TVZWX1R4RGZyUGRpOGozOGs4a2o?oc=5",
    "source": "인천투데이",
-   "date": "2026-12-16T04:41:05Z"
+   "date": "2026-12-16T04:41:05.000Z"
   },
   {
    "kind": "video",
@@ -100,25 +134,12 @@
    "date": "2026-12-10T05:05:26+00:00"
   },
   {
-   "kind": "video",
-   "title": "성한이 직접 참여한 골.유.박 기념 유니폼 출🌈시🌟임💎박",
-   "link": "https://www.youtube.com/watch?v=vF1yFCAYaG0",
-   "source": "SSG랜더스 유튜브",
-   "date": "2026-12-09T10:10:09+00:00"
-  },
-  {
-   "kind": "video",
-   "title": "❤️우리집 골든글러브 듀~오🏡❤️ | 2026 KBO 골든글러브 시상식 비하인드",
-   "link": "https://www.youtube.com/watch?v=PqgTkkrD5yg",
-   "source": "SSG랜더스 유튜브",
-   "date": "2026-12-09T10:00:01+00:00"
-  },
-  {
-   "kind": "video",
-   "title": "이건 내가 골유박이 되기까지의 이야기다",
-   "link": "https://www.youtube.com/watch?v=MykvthNfQ0w",
-   "source": "SSG랜더스 유튜브",
-   "date": "2026-12-08T13:00:07+00:00"
+   "kind": "news",
+   "title": "프로야구 SSG, 2027시즌 신임 주장으로 최정 선임",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qcGpRd2hWOEpKdVF3TnduT3NfZGN1V0pEeFpsajdBVFdaMWxvSVBrcXRXMFNobFFaNmlDOVJvOUJHOFFwTXRNX2lrQS1DZHBwSHdHLS1NZFVhRU3SAWBBVV95cUxPRGgxTTlxaUJsTXJCZDFGcGUxRlVoLXg5c2pTV0Zub29kS25OWTA2c3RPVFQ1RHo2b3Vhd29NcFZoRTJSQVE2b3ZSajd0UUh2YXU3bVJxSk1BOUwyQkhYWWo?oc=5",
+   "source": "연합뉴스",
+   "date": "2026-12-10T02:01:21.000Z"
   }
- ]
+ ],
+ "updated": "2026-12-18T13:26:27.171Z"
 }
