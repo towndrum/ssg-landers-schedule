@@ -2,10 +2,31 @@
  "items": [
   {
    "kind": "news",
+   "title": "닷새 만에 직장인 1년 연봉 버는 야구스타…합리적 투자인가, 기형적 돈 잔치인가 [프로야구 몸값 300억 시대]",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56SHdPV3VKYVQxTEUxNWZ1dUZPLUlwQ1I1dFVReXRKU3Y4ZjNXQXJPeHZ1R0NDM2tKZFp5bVdHbExiVGIwMVJsNG5RNjFhcnFZdVpGTkpQT3h5dHBEbi1paTRjMDZzWDNtUUlCeHln0gFzQVVfeXFMUGhIWEU3emVfWk9kaEh4c2cyeW4tU0lmOVRsajExMGU0UEl3Vi1HQ1FXQmRidmVGY3ZmSkhzbDZ2SUszRE5GeGFocVp6cUx5andzV2xvMDhnUkRtNjFFdjBkRmYyWHRTdEtVT2RpdS14UlZ2aw?oc=5",
+   "source": "한국일보",
+   "date": "2026-12-18T19:30:00.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "SSG 401억→삼성 209억→KIA 125억! 'FA 1000억' 시대 눈앞인데…LG·NC·롯데 아직 한 푼도 안 썼다",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3cUU5WXNITGJLNHh6cEhUMzRld1VkXzRMREFla2d0WmM5eVdLVWRSbEZreFU5TU1pbmpud0hDUW1TbGdRemZhSG5ucXJadW91X05qd293?oc=5",
+   "source": "네이트",
+   "date": "2026-12-18T16:01:00.000Z"
+  },
+  {
+   "kind": "news",
    "title": "외부 FA 영입 직격타…SSG·KIA 외야, 기존 자원 생존 경쟁 비상",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaFE0T0NZTWFnN29MdENfN1VEMWxtVTJmUDlLbEtWWExWOG0zNHZLdW8zQXBTdjdMM2dsdEZRVUhjU0tkUXVTYURoamxZaHlMN01GOTI3eEc1WVM3cTZ0dnBsbGtGdXhRMnQtaXpBVWRZQmVlc0hHV2pCME1ZazI2UjNJUDYwMVd0OGxoSHpDTzdDczVWZHA4VWV4ekI3TEtqNnF0QzBVeEJ6M3hvNnZyNlNxTFhqc1ZzZG9tZm03TE55QWZrclJiaGhLZ19aZw?oc=5",
    "source": "데일리안",
    "date": "2026-12-18T10:19:00.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "`구원매치` SSG 구자욱-삼성 원태인 FA 이적·잔류 후 내년 4월 16일 첫 만남",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10Q1RPNG5BUzA2VDdOYi1kVHdZX1VmV2ZfVGRtenRmN2drbnZVZ3lycHhQSV9TUEVNUE1DeXhKX0NWWVpmZ2hMQXExYXQtSkRRc2lGUnU5RmZyekFWVGgzYQ?oc=5",
+   "source": "마이데일리",
+   "date": "2026-12-18T09:05:53.000Z"
   },
   {
    "kind": "video",
@@ -13,20 +34,6 @@
    "link": "https://www.youtube.com/watch?v=FaOVQ1Ve-Os",
    "source": "SSG랜더스 유튜브",
    "date": "2026-12-18T09:00:55+00:00"
-  },
-  {
-   "kind": "news",
-   "title": "[공식발표] SSG랜더스 2027시즌 코치진 개편...조동화 벤치코치·김성현 1루 주루-작전코치 등 구축",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4NjI3VGFPTEY0aFQxbXc0TTFpTS1IR2l4aC1UYl9aMTJOUDdDOXdHVHdzS091bml5Q0dVY3lMTDZTTTFQN3pYaGJxWEl6NVkyUEY1eFhBSTc3d3I5bzVzUw?oc=5",
-   "source": "마이데일리",
-   "date": "2026-12-18T08:32:00.000Z"
-  },
-  {
-   "kind": "news",
-   "title": "눈물로 떠났던 구자욱, 5월 11일 대구 돌아온다…FA 이적생들의 '친정 더비'는 언제?",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RbWVfUWxERTBWbFJ5dFYyak1YT2ZRN25PVUlzV2FScFljNnpXWkVjdDAtSVpJeTJEaU5pU3JGOHdJbDhYc0MzaS1jOTlOU0otVncyUFFsVGFfcjQ?oc=5",
-   "source": "일간스포츠",
-   "date": "2026-12-18T07:02:00.000Z"
   },
   {
    "kind": "news",
@@ -44,10 +51,10 @@
   },
   {
    "kind": "news",
-   "title": "[오피셜] 308억 구자욱, 삼성과 4월 16일에 처음 만난다! KBO 2027시즌 3월 20일 개막 확정…올스타전은 7월 3일",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90dkZXajlubmZVcnNqbkx5VDVOa3Q0WlpkMVNzeDk4eG9LWUVZSjhNM0w3R2RvdXN2UUVBMmhkT1RxTXF3TmVRdXhmQWhNVk1JTlByTnln?oc=5",
-   "source": "네이트",
-   "date": "2026-12-18T04:17:00.000Z"
+   "title": "[오피셜] 308억 구자욱, 삼성과 4월 16일에 처음 만난다! KBO 2027시즌 3월 20일 개막 확정... 올스타전은 7월 3일",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Nb2tQSkZwSU5hNXh0WVZqN0s2eXVEV3RSc09LZXVPdFFkVmYtV3lVNElqYW8wWlJmaEt6Nkk1RmRsOGpKc18yUWNuVTZiSU5FbktHRG9leE41YW43Z1JkWjdLRnlCX2twcnfSAW9BVV95cUxNUG9GbGxCa29icF81c2FNMmhwdklTQmp6VWJsRm1aWlhCeWlFd0NMeGxxOExNUWpxS3hhZmI3ZXdqZDNDTGprWXpjUTdUZ3NWNzcwLUhPMWNIRmthV3d4RFVPc1ZUOUFVNVh6eG95TGs?oc=5",
+   "source": "머니투데이",
+   "date": "2026-12-18T04:16:08.000Z"
   },
   {
    "kind": "news",
@@ -58,10 +65,10 @@
   },
   {
    "kind": "news",
-   "title": "'308억 구자욱 영입→FA 철수' 잘 지키는 게 전력강화, SSG '부상 관리 전담부서'까지 꾸렸다",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yWE9DbVNvVXk2YVhCZjF6b3NUNnNxRTIyTXFWV210SERjdG41eXA1Vk9lS3BSa3h5Z0Zvc1p2N2tfUWdOSjg3ZURzSnU5WXhVQXltSUVITnJRQjBWeEpxUDl4cDNrVnpvZVHSAW9BVV95cUxObjNXdmluNkt5bVU2S3FJVTdna0RRdWs0N012eExPcFp3U05MVEhxelllcXFaTmJDdXRmaWh2UmFoTUVaLVlzbnRZZ2tLNWNubWo0SmlOSVl0eHFtMTRfU3A1czI1aDFFb2w3aWJqV1U?oc=5",
-   "source": "머니투데이",
-   "date": "2026-12-18T02:01:12.000Z"
+   "title": "'봉중근·이명기 1군 합류' SSG, 마지막 문학 시즌 코칭스태프 구성 완료",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90MEpWRzNJbjRJVGZTRnpBTjlGU012akktdEo2bWRrb0VQNExnUlBXOEtrZ251dzZENjdKczZHYjdDeGFuckNqcHRSLWdvU3pqekx5UGRmZURMUms?oc=5",
+   "source": "일간스포츠",
+   "date": "2026-12-18T02:20:00.000Z"
   },
   {
    "kind": "news",
@@ -86,10 +93,10 @@
   },
   {
    "kind": "news",
-   "title": "산타로 변신한 SSG랜더스 선수들…인천 아동 400명에 따뜻한 나눔",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45TjB0czdscHUxZTFoYmVYemJKOENDaV9ENTZBTFRxcVJYLXcyQVhnUkJ2ckx2Y3VNSldrcGhYYWtmUk9hT0d2UFIwMjBMNndfTU1JNDVaTUpkSGM?oc=5",
-   "source": "경기일보",
-   "date": "2026-12-17T07:27:13.000Z"
+   "title": "'308억 계약하고 미국 간다' 삼성 떠난 구자욱, 24시간 비행부터 새로운 도전 \"시차 적응이 힘들더라\"",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObFo1MDdRTU5XcEMyRDVuZzhIOHpnZHdhemoyNDI0N3dNbEpxcEZfRlhLRVFjc0VSUDk1REpYczAyTXZJdEhmcjVrR0JmY29yRWRrbDdhZ1ZWMEt0SEd6YTVZb2txenFTMWJtU1o5NmdJRklLbGpxbzIwNlFlaGJwcWtBQQ?oc=5",
+   "source": "조선일보",
+   "date": "2026-12-17T16:17:40.000Z"
   },
   {
    "kind": "news",
@@ -132,14 +139,7 @@
    "link": "https://www.youtube.com/watch?v=x_YKIQH4O1o",
    "source": "SSG랜더스 유튜브",
    "date": "2026-12-10T05:05:26+00:00"
-  },
-  {
-   "kind": "news",
-   "title": "프로야구 SSG, 2027시즌 신임 주장으로 최정 선임",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qcGpRd2hWOEpKdVF3TnduT3NfZGN1V0pEeFpsajdBVFdaMWxvSVBrcXRXMFNobFFaNmlDOVJvOUJHOFFwTXRNX2lrQS1DZHBwSHdHLS1NZFVhRU3SAWBBVV95cUxPRGgxTTlxaUJsTXJCZDFGcGUxRlVoLXg5c2pTV0Zub29kS25OWTA2c3RPVFQ1RHo2b3Vhd29NcFZoRTJSQVE2b3ZSajd0UUh2YXU3bVJxSk1BOUwyQkhYWWo?oc=5",
-   "source": "연합뉴스",
-   "date": "2026-12-10T02:01:21.000Z"
   }
  ],
- "updated": "2026-12-18T13:33:14.251Z"
+ "updated": "2026-12-19T02:16:41.635Z"
 }
