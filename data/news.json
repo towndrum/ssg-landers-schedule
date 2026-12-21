@@ -2,17 +2,45 @@
  "items": [
   {
    "kind": "news",
-   "title": "308억 구자욱·100억 홍창기·67억 최지훈… 그렇다면 김지찬은 얼마일까, 삼성도 긴장할 수밖에 없다",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqUzhFOGJfdTVvQzEyVDlIZHdaMkdwOE8tUVlnTW1RZkZnWVl3VVlSdUM3TlIwVDNXSVpQWWpPblpxWktHZXVXUGwtMFhacnhBM3lnSUk5MU1MQQ?oc=5",
-   "source": "파이낸셜뉴스",
-   "date": "2026-12-21T02:00:00.000Z"
+   "title": "'쇼핑 끝' 두산 외부 FA 철수 선언! 구자욱-홍창기 놓쳤지만→단돈 64억에 공격 업그레이드 \"계획 범위 내 전력 보강, 감독님도 흡족\"",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMDFTaEpPdVRYQWZEV0hCQkk4M3YxVDJlQXpyU1M3LTlwN2NzWjQ4bFc1blJPbjdZOWdidGNTOXVjNzNIblRlbktFX2kzdlNueGJMSG56dzlvVVJ1akhLeTJqOGNfcmhnMTFlYjh4dXQtZTl2YVVxbmstV0xNbjdkTzl1NA?oc=5",
+   "source": "조선일보",
+   "date": "2026-12-21T16:10:00.000Z"
   },
   {
    "kind": "news",
-   "title": "내년 3월 20일 인천서 롯데 ‘이동욱호’ 출항",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43TmhwczA3RGtybXNoaFowenpaeGJXQnRDR0pnXzRib0tFcVA1Z2VDdW00TjZpdnlwWlhDY1JhX3cyZDltTXRTNFlIV0c1bF95SmlmWFQ2aFA3WDMtQmtoclR3Q29FQXV6RXpHUWJqRXR2M1Fi?oc=5",
-   "source": "부산일보",
-   "date": "2026-12-20T08:59:57.000Z"
+   "title": "[송재우의 야구 직관]떠난 선수 향한 분노, 어디까지가 팬심일까",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OT0xSWmtucU5TemFKclN5YWNYWGRhU0FuWU5Hd2dvelRlYVZhOG1CUHZUVGZTZUg3YnVkWjFxcVJoY2hoZkRheUh2RzZCZjhCT2l3ZTZaTlg5S0laQU44dWFLZlVpcHBvUm1HbTdEclVqZUluSEHSAWZBVV95cUxPaFZnT2NoSndyVFNXc1ZwekhtYTc3TDRDS3R1VXZaMXZEb3o4RjBXY2Z5VnU1UTVmVTJWQjZFT1U4MFV4QUswRDBNNjRrUzl3ZkpPNTZCOWNxSlhoZ1VISjNPZGgtSVE?oc=5",
+   "source": "동아일보",
+   "date": "2026-12-21T14:00:00.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "최정·김광현, 일일 산타 됐다… 인천 아동 400명에게 선물 전달",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3ZFVGaVNNYVlFNmk0T3hyalI2QjYydnItYW9Sb2R5cG1KeEw1RFJRTmp5UFJNMGZlQ2JNOVVhdXg3YU5GTjJ3YXR0Y2d3TmpSU0ZUN3dNTEY2Y2tpZjJJN1B5eUROa0l1cmc?oc=5",
+   "source": "금강일보",
+   "date": "2026-12-21T13:15:00.000Z"
+  },
+  {
+   "kind": "video",
+   "title": "최지훈과 원숭이가 싸우면 누가 이길까 | 훈련N분전",
+   "link": "https://www.youtube.com/watch?v=95AW0s8ObiA",
+   "source": "SSG랜더스 유튜브",
+   "date": "2026-12-21T09:02:11+00:00"
+  },
+  {
+   "kind": "news",
+   "title": "[SW포커스] 다시 마운드 위로… 박종훈의 끝나지 않은 도전",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LS0I1bkdIWTVONGdpZE8yc3BkaC1fU2pLY2ZHdlVGTHZienYwQVU0QnVGU0FYVHdyQzV4Q0RFRkZpT1NuclZsZmVfSUxIMGpkekFwV1J5czVxTHd3VkhCYUh3?oc=5",
+   "source": "스포츠월드",
+   "date": "2026-12-21T06:12:18.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "조병현 “팔 상태 더 좋아졌다…내년은 통산 100세이브 목표”",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhbGxHN09pU0xkNExKSEpDUHVibDVGbEFicUwtcjJldnFKY0h5WGdlQ1ltZldNak1QOUVqTENjZERVQlJXeUc5T0VhX3hWSWYwaUhHOERJVmhzX3dJM3fSAWNBVV95cUxPcmZWMUd4R1dYck1ZUXVKdFg5dEZxelktTmdDMEZCTzFhNmxhTFdkcHJad0FQUm5PU1RZU3FGYlN6eFBLLTJQU1RYR3pNWmxCdkF6dENkSFJ0bm5IX0JkeE1TWk0?oc=5",
+   "source": "스포츠경향",
+   "date": "2026-12-21T05:44:00.000Z"
   },
   {
    "kind": "news",
@@ -30,13 +58,6 @@
   },
   {
    "kind": "news",
-   "title": "SSG 정동윤, 치어리더 강지은과 열애…나란히 '스킨십 사진' 올렸다",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJeWRqN1kzdDVjZndaM256Q1IxSTdVcWNPdV90TW05OXJqYXNVMUZDbjk3bklScTd3WmxyS3NNR0xJTDk1UzR3ZTVxZXp3VkQwMzJIT2xhX0ZJMUFsMjNfRUJ5ME8?oc=5",
-   "source": "뉴스1",
-   "date": "2026-12-20T05:18:57.000Z"
-  },
-  {
-   "kind": "news",
    "title": "\"박동원이 먼저다, 난 당연히 LG트윈스\" 마운드에서도, 마인드도, 그저 든든한 LG맨, 조급해하지 않고 천천히 '협상 순번' 기다린다",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVR2dyYjJ0b3hHLVFrNHBPcU9Zc1JyT0xlNkFZc1FvdmV5SVp4T3ZPbE5RVTNiTEpONWpYc1ItbWR6WE10emZhdENRNUlfUXB1QjhoQlFqRGNKNi03NDFZcEZlai1Nb1NmbmlYd3dNcElzUGw4cGpJbmRDUEJudw?oc=5",
    "source": "스포츠조선",
@@ -44,17 +65,17 @@
   },
   {
    "kind": "news",
+   "title": "프로야구 FA 22명 중 13명 계약…9명은 아직 협상 진행 중",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52RlI0UEJoOEVmZl9FV2k1YnllakFlR2FPeVNnZl9iNm1ZY3kyQjRSTktwRVVScnhGdWlfekZVaFBTbGM2UEUydmV4alpucHBYYmRkelkxckgzckxuVVEwS3p2bVRXeHpzMmRfTV94ZWxwUQ?oc=5",
+   "source": "톱스타뉴스",
+   "date": "2026-12-20T04:37:19.000Z"
+  },
+  {
+   "kind": "news",
    "title": "프로야구 FA 22명 중 미계약자는 9명…성탄 선물 언제쯤",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjWVQySVduZ1RxVVhTRzJpUkp6RFNBODVGY01adFpGSE0wS0tORHU2TF9KVWhsUm4tcmxJemcweFlmM3h2QkNMRVFkTXdaSW9CeTdkOEpMTVRfRjA?oc=5",
    "source": "연합뉴스",
    "date": "2026-12-20T04:28:26.000Z"
-  },
-  {
-   "kind": "news",
-   "title": "[오피셜] \"한국 국가대표 영입했다\" 잠수함 투수 박종훈, SSG 방출→호주 멜버른에서 재기 도전",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5veXF2ODd3cFVwdDdLTHFHcTZWVjdoN0FPMnV3Y3pKWUdaeFNMNDA1S1RGemtYaWhCcnRkdnhFVEozZGhuT2hmVHhBUTJuSC0yTElLdWo1RnlwNGFsX1lMWFY3STRuRFozc0VJUWVUakk?oc=5",
-   "source": "SPOTV NEWS",
-   "date": "2026-12-20T04:14:10.000Z"
   },
   {
    "kind": "news",
@@ -66,9 +87,16 @@
   {
    "kind": "news",
    "title": "'구자욱에 308억+내부 삼총사 단속' FA 철수한 SSG, 스토브리그는 끝나지 않았다... '외야+불펜' 트레이드로 빈틈 메울까",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5a3NLOWcyZHFXdHNzVlkyUzE3SEw0NFRRQ0NDbEhSbjNIRlpFUDNlYXdmYUgtaDQ3emFIdmJCNE9sRFQyWC1QVHZ6LVowV3ZaVjFFcGxoNWYxRHBlVG05UjB6Q0Vwalh6bEFwcU0ydG9yM1MxaUE?oc=5",
-   "source": "스타뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xa1pIMjJTazZsQVBES2pMcVFyck8tSjlub2RkdjRqVHRCNHg4R2lLakpDZGVNckZpTFZTS1hZakdNVjQxTUhsT1lTcEREb2lhWHpLeDhQb0lQX19zdkR2QlJ6RmZUbnVGRUHSAW9BVV95cUxQMlBteWQ3ZEw0MmtyXzJUbHJYMU5kck9RcHpXT054VTdzQnpoWFZ6MWhYUnpqQW5QUmRKOHFvU0hTMEEwa2t3Nk1nY2FuVXpRYm9IRG5MXzB6WlNrVG1rMWs1aVhxZTV4aVFHcEZsYzg?oc=5",
+   "source": "머니투데이",
    "date": "2026-12-19T16:21:00.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "야구선수♥치어리더 커플 또 탄생…럽스타그램으로 당당하게 열애 공개",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kMklHYnJncy1tdkJwbXU3Q0JZTERsUUZZZEdJZS1uXzcwZVl4LVF6amkzTl8yNnBFMlBfN0lQOGp6OVhDZXA2V281Y3NMOTNlMV96MA?oc=5",
+   "source": "엑스포츠뉴스",
+   "date": "2026-12-19T10:57:26.000Z"
   },
   {
    "kind": "news",
@@ -85,32 +113,11 @@
    "date": "2026-12-19T01:48:00.000Z"
   },
   {
-   "kind": "news",
-   "title": "`구원매치` SSG 구자욱-삼성 원태인 FA 이적·잔류 후 내년 4월 16일 첫 만남",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10Q1RPNG5BUzA2VDdOYi1kVHdZX1VmV2ZfVGRtenRmN2drbnZVZ3lycHhQSV9TUEVNUE1DeXhKX0NWWVpmZ2hMQXExYXQtSkRRc2lGUnU5RmZyekFWVGgzYQ?oc=5",
-   "source": "마이데일리",
-   "date": "2026-12-18T09:05:53.000Z"
-  },
-  {
    "kind": "video",
    "title": "오늘 밤 지영 셰프가 만든 음식을 54000개 먹어주겠어 | 쓱튜브×요리하지영🍗",
    "link": "https://www.youtube.com/watch?v=FaOVQ1Ve-Os",
    "source": "SSG랜더스 유튜브",
    "date": "2026-12-18T09:00:55+00:00"
-  },
-  {
-   "kind": "news",
-   "title": "[오피셜] 308억 구자욱, 삼성과 4월 16일에 처음 만난다! KBO 2027시즌 3월 20일 개막 확정…올스타전은 7월 3일",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90dkZXajlubmZVcnNqbkx5VDVOa3Q0WlpkMVNzeDk4eG9LWUVZSjhNM0w3R2RvdXN2UUVBMmhkT1RxTXF3TmVRdXhmQWhNVk1JTlByTnln?oc=5",
-   "source": "네이트",
-   "date": "2026-12-18T04:17:00.000Z"
-  },
-  {
-   "kind": "news",
-   "title": "[야구] SSG, 2027시즌 코칭스태프 보직 확정… 봉중근 불펜코치·조동화 벤치코치",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95eWVQcUd0Qk91UDNYQ1hJXzNWZ3VrM0ZJcHd0ckMwNmpoOGp4ZlY0MG5WZ056RmR0bkJaVVBtNUNuWDdmT3Vtb1RGOXdISDRiNXREY1NIM2dtOWE1VXZ3RVMtUzNkb1dBYUE?oc=5",
-   "source": "천지일보",
-   "date": "2026-12-18T03:04:22.000Z"
   },
   {
    "kind": "video",
@@ -132,14 +139,7 @@
    "link": "https://www.youtube.com/watch?v=uKW8HFCdhfA",
    "source": "SSG랜더스 유튜브",
    "date": "2026-12-11T08:44:18+00:00"
-  },
-  {
-   "kind": "video",
-   "title": "WELCOME 구자욱✨ 입단식 LIVE",
-   "link": "https://www.youtube.com/watch?v=x_YKIQH4O1o",
-   "source": "SSG랜더스 유튜브",
-   "date": "2026-12-10T05:05:26+00:00"
   }
  ],
- "updated": "2026-12-21T02:15:55.155Z"
+ "updated": "2026-12-21T16:56:53.548Z"
 }
