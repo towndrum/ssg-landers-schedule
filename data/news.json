@@ -2,10 +2,31 @@
  "items": [
   {
    "kind": "news",
+   "title": "이마트, SSG랜더스 FA엔 401억원··· 사원·대리에겐 권고사직 논란",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FUGVka2pHTE5uM0VPTHhnN0JYajZlcTBuc3JEaFpRSUp3S1lLTG5JN2EySXhiaU5fTDcxYUhtV3JhODRCX09SLUlCVF80NE55SmNTVUxJTlRsMUpid2V1VzUtVk1mWjAzcXJoUi12S3M?oc=5",
+   "source": "인천투데이",
+   "date": "2026-12-22T07:26:22.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "'동래불사동' 프로 스포츠의 겨울도 사라지고 있다",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXeFlHY1hjaHZBR0M2M3ctZmpHNjd5STJfV1pqcll6QzkycDE2RjlRWk5yYVRYTHRjanMzUVBQQzZtZ0lGTk52X2R5T3dyM2tlVjVialFQRUlqTWZpeXQ5Y0RJd1pteUUzX29ZY3BaWVVyNjVFc3AwT2paZ1FnQQ?oc=5",
+   "source": "스포츠조선",
+   "date": "2026-12-22T00:31:51.000Z"
+  },
+  {
+   "kind": "news",
    "title": "12월 22일 쏠퀴즈 정답 ‘SSG 랜더스’…퀴즈팡팡·H포인트도",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WR3F4T1UydlQ1ajFIdk5tSW52VXJqQWdneXhEQXl4TmtmLXEyWlVVVF91WWRmSE42ZFBsZjQ0SjFNenNTZTUzdkVGZ2tuNzR3T1JkTnhqNjh4NGw2ajg5R1F6cVJGUQ?oc=5",
    "source": "비건뉴스",
    "date": "2026-12-21T23:10:48.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "'쇼핑 끝' 두산 외부 FA 철수 선언! 구자욱-홍창기 놓쳤지만→단돈 64억에 공격 업그레이드 \"계획 범위 내 전력 보강, 감독님도 흡족\"",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMDFTaEpPdVRYQWZEV0hCQkk4M3YxVDJlQXpyU1M3LTlwN2NzWjQ4bFc1blJPbjdZOWdidGNTOXVjNzNIblRlbktFX2kzdlNueGJMSG56dzlvVVJ1akhLeTJqOGNfcmhnMTFlYjh4dXQtZTl2YVVxbmstV0xNbjdkTzl1NA?oc=5",
+   "source": "조선일보",
+   "date": "2026-12-21T16:13:00.000Z"
   },
   {
    "kind": "news",
@@ -22,32 +43,11 @@
    "date": "2026-12-21T13:15:00.000Z"
   },
   {
-   "kind": "news",
-   "title": "구자욱 놓쳤지만…‘큰손’ 떠오른 두산, 박동원·배정대 영입",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85VExfOTZ0UUpfNTR4S19sdVRGb0FFSVUwNVBTejFveXdpRzFQN3padjEzV2FtVHZSbE5JamdZRi1OY2x1cHVrOEp0VmEwSExBMTVranpGc0RmQWRseWo2M1plMk5HSWM?oc=5",
-   "source": "한겨레",
-   "date": "2026-12-21T10:01:00.000Z"
-  },
-  {
-   "kind": "news",
-   "title": "[SW포커스] 다시 마운드 위로… 박종훈의 끝나지 않은 도전",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LS0I1bkdIWTVONGdpZE8yc3BkaC1fU2pLY2ZHdlVGTHZienYwQVU0QnVGU0FYVHdyQzV4Q0RFRkZpT1NuclZsZmVfSUxIMGpkekFwV1J5czVxTHd3VkhCYUh3?oc=5",
-   "source": "스포츠월드",
-   "date": "2026-12-21T06:12:18.000Z"
-  },
-  {
-   "kind": "news",
-   "title": "SSG서 방출된 박종훈, 호주 멜버른 입단…현역 연장 도전",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04NjFjRnA5UmZ5X25zOWJSeFhRWnUtNlNqeXZXS1lwQVZLRUdHOV92eWF5SFRfWUJMWEJTZ3NnSWhGLUxiaWNvQUtJcnB4dnRkbXJxeTI3NEtIRXFoTkdLRnQwZDl5dEV4SFF5T3RXOXdGanQwRDNncVhiMNIBf0FVX3lxTFBvTjhMa2lMYWNabmxBT29Pby1TRDIyUzFIdkRQbHR1MGxuVXN4a04yWDhpQy1xaDFUbDFLc1h2SVV0a0RPVl83Q0R0cGo4Rm9tMWRGS1l3Z2xDWVVkVC13a25UMVpxaWZiSldxbENsYlJfNUZudWZtRTBrWno1UnM?oc=5",
-   "source": "데일리스포츠한국",
-   "date": "2026-12-21T02:15:56.000Z"
-  },
-  {
-   "kind": "news",
-   "title": "'시민야구장서 처음 만났는데' 김헌곤, SSG로 떠난 구자욱에 작별인사",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UMzJxY01kYnZpN0gxNVNIUUIwLWROT3dyLXA0YWNsUHN2azZwOU03YTM1Zk9MWmsyVko3WXNyc3MwblhwLVBFWG9uSDU3clhGNldISE5Jb0N0anZ0bm03SjlUSGNoOXNEMFkwZ3Q2azfSAXRBVV95cUxOV2c4cldWMDVOVnZYbE0zUnBhVEhVR2JFdy10UGdscXNmTUIxWjI4ZlRYUjB4NHc4RjJrM01TdFo2cGRaM3JhRGV3ekRwZEY4eFlVTHlOazdubVllN0tJZHdNU21wT1VHZ2JqbHlNeEdVRktJcA?oc=5",
-   "source": "스포츠한국",
-   "date": "2026-12-21T02:06:54.000Z"
+   "kind": "video",
+   "title": "최지훈과 원숭이가 싸우면 누가 이길까 | 훈련N분전",
+   "link": "https://www.youtube.com/watch?v=95AW0s8ObiA",
+   "source": "SSG랜더스 유튜브",
+   "date": "2026-12-21T09:02:11+00:00"
   },
   {
    "kind": "news",
@@ -58,24 +58,17 @@
   },
   {
    "kind": "news",
-   "title": "내년 3월 20일 인천서 롯데 ‘이동욱호’ 출항",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43TmhwczA3RGtybXNoaFowenpaeGJXQnRDR0pnXzRib0tFcVA1Z2VDdW00TjZpdnlwWlhDY1JhX3cyZDltTXRTNFlIV0c1bF95SmlmWFQ2aFA3WDMtQmtoclR3Q29FQXV6RXpHUWJqRXR2M1Fi?oc=5",
-   "source": "부산일보",
-   "date": "2026-12-20T08:59:57.000Z"
+   "title": "SSG서 방출된 잠수함 투수 박종훈, 호주 멜버른 입단",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16ZWtjbUJoR1JsMDE2ei1oQXBGSmpadTQ5ZGZjZ3RuRm1SVnhtbGdqNklaNXp0UURhMTdDSjduWFItdkFYbG16NlcwWGRhT0NZU0NkZFJRc1RMbVNVVzRFddIBeEFVX3lxTE85T0hkeWdTY0c2VG9ad2hqeUVTempPU0hVRU5ycXNIOGhQZ3FfbUwwMXdMZjg3VUg0TjRCRlNNQnpDNF8td3ZieHljV0VrSGpPSV9RczE0MjBITUFKNjlMWmw3UHhub0dPUEpUa0xPQTJJaVNIQ0ozUA?oc=5",
+   "source": "뉴시스",
+   "date": "2026-12-20T07:47:24.000Z"
   },
   {
    "kind": "news",
-   "title": "\"박동원이 먼저다, 난 당연히 LG트윈스\" 마운드에서도, 마인드도, 그저 든든한 LG맨, 조급해하지 않고 천천히 '협상 순번' 기다린다",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVR2dyYjJ0b3hHLVFrNHBPcU9Zc1JyT0xlNkFZc1FvdmV5SVp4T3ZPbE5RVTNiTEpONWpYc1ItbWR6WE10emZhdENRNUlfUXB1QjhoQlFqRGNKNi03NDFZcEZlai1Nb1NmbmlYd3dNcElzUGw4cGpJbmRDUEJudw?oc=5",
-   "source": "스포츠조선",
-   "date": "2026-12-20T05:06:58.000Z"
-  },
-  {
-   "kind": "news",
-   "title": "[오피셜] \"한국 국가대표 영입했다\" 잠수함 투수 박종훈, SSG 방출→호주 멜버른에서 재기 도전",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5veXF2ODd3cFVwdDdLTHFHcTZWVjdoN0FPMnV3Y3pKWUdaeFNMNDA1S1RGemtYaWhCcnRkdnhFVEozZGhuT2hmVHhBUTJuSC0yTElLdWo1RnlwNGFsX1lMWFY3STRuRFozc0VJUWVUakk?oc=5",
-   "source": "SPOTV NEWS",
-   "date": "2026-12-20T04:14:10.000Z"
+   "title": "SSG 정동윤, 치어리더 강지은과 열애…나란히 '스킨십 사진' 올렸다",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJeWRqN1kzdDVjZndaM256Q1IxSTdVcWNPdV90TW05OXJqYXNVMUZDbjk3bklScTd3WmxyS3NNR0xJTDk1UzR3ZTVxZXp3VkQwMzJIT2xhX0ZJMUFsMjNfRUJ5ME8?oc=5",
+   "source": "뉴스1",
+   "date": "2026-12-20T05:18:57.000Z"
   },
   {
    "kind": "news",
@@ -86,17 +79,45 @@
   },
   {
    "kind": "news",
-   "title": "야구선수·치어리더 커플 탄생…SSG 정동윤, 강지은과 열애",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EM2gydlhpRjhWUmI4d3l6VFJZaGZRNWVnb1Fpek9GTjBibWJPLXVGTWx4UUhmYVRueVN1Y2NRMTRjeW1YZEcyMkowelVUcjVUOUVMRVVlaUQyQTJtWWN6ZtIBeEFVX3lxTFBmMzZEYkFJMThaTGNBbmMtem5mVi15ekdPYjZJM2drQzZ5dnBITUhNNjF0SFotLXhOS3BmU2Q4d0V6NjRQRWpGb3AwVlB4Z0dIbGVzSXUxTFBtd0p3UEEyNUZRQ2J2aEtVSEFBdzc4N1hER24zS3pzZw?oc=5",
-   "source": "뉴시스",
-   "date": "2026-12-19T08:01:47.000Z"
+   "title": "'구자욱에 308억+내부 삼총사 단속' FA 철수한 SSG, 스토브리그는 끝나지 않았다... '외야+불펜' 트레이드로 빈틈 메울까",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5a3NLOWcyZHFXdHNzVlkyUzE3SEw0NFRRQ0NDbEhSbjNIRlpFUDNlYXdmYUgtaDQ3emFIdmJCNE9sRFQyWC1QVHZ6LVowV3ZaVjFFcGxoNWYxRHBlVG05UjB6Q0Vwalh6bEFwcU0ydG9yM1MxaUE?oc=5",
+   "source": "스타뉴스",
+   "date": "2026-12-19T16:21:00.000Z"
+  },
+  {
+   "kind": "video",
+   "title": "오늘 밤 지영 셰프가 만든 음식을 54000개 먹어주겠어 | 쓱튜브×요리하지영🍗",
+   "link": "https://www.youtube.com/watch?v=FaOVQ1Ve-Os",
+   "source": "SSG랜더스 유튜브",
+   "date": "2026-12-18T09:00:55+00:00"
   },
   {
    "kind": "news",
-   "title": "SSG랜더스, 내년 3월 20일 문학서 롯데와 개막 2연전",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yc05QRWlZemNma1ZMbU9GY1pQQVlzQktmenlJVE45NnVOMXcyRXdTV2VOX1FXa2h3aGllY1NLbWZta1hVa3A4X0xCdTByZXNRMjRoVkhtNjdVak41VHlpcC1ON3g0cnZ1RTFhVFhPYlU?oc=5",
-   "source": "인천투데이",
-   "date": "2026-12-18T04:36:01.000Z"
+   "title": "산타로 변신한 SSG랜더스 선수들…인천 아동 400명에 따뜻한 나눔",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45TjB0czdscHUxZTFoYmVYemJKOENDaV9ENTZBTFRxcVJYLXcyQVhnUkJ2ckx2Y3VNSldrcGhYYWtmUk9hT0d2UFIwMjBMNndfTU1JNDVaTUpkSGM?oc=5",
+   "source": "경기일보",
+   "date": "2026-12-17T07:27:13.000Z"
+  },
+  {
+   "kind": "video",
+   "title": "송년회 대신 훈련회🎄🎅",
+   "link": "https://www.youtube.com/watch?v=mIrWQXzjlR0",
+   "source": "SSG랜더스 유튜브",
+   "date": "2026-12-16T03:00:18+00:00"
+  },
+  {
+   "kind": "video",
+   "title": "엄마, 아빠, 으쓱이, 성한 : 이거지 | 박성한 골든글러브 유니폼 화보 촬영 비하인드",
+   "link": "https://www.youtube.com/watch?v=LOOjTRBZDK4",
+   "source": "SSG랜더스 유튜브",
+   "date": "2026-12-14T09:00:30+00:00"
+  },
+  {
+   "kind": "video",
+   "title": "보고 싶은 얼굴들이 한자리에 다 모였다😮 구자욱 입단식&기자회견 비하인드",
+   "link": "https://www.youtube.com/watch?v=uKW8HFCdhfA",
+   "source": "SSG랜더스 유튜브",
+   "date": "2026-12-11T08:44:18+00:00"
   },
   {
    "kind": "news",
@@ -104,7 +125,21 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qcGpRd2hWOEpKdVF3TnduT3NfZGN1V0pEeFpsajdBVFdaMWxvSVBrcXRXMFNobFFaNmlDOVJvOUJHOFFwTXRNX2lrQS1DZHBwSHdHLS1NZFVhRU3SAWBBVV95cUxPRGgxTTlxaUJsTXJCZDFGcGUxRlVoLXg5c2pTV0Zub29kS25OWTA2c3RPVFQ1RHo2b3Vhd29NcFZoRTJSQVE2b3ZSajd0UUh2YXU3bVJxSk1BOUwyQkhYWWo?oc=5",
    "source": "연합뉴스",
    "date": "2026-12-10T08:00:00.000Z"
+  },
+  {
+   "kind": "video",
+   "title": "WELCOME 구자욱✨ 입단식 LIVE",
+   "link": "https://www.youtube.com/watch?v=x_YKIQH4O1o",
+   "source": "SSG랜더스 유튜브",
+   "date": "2026-12-10T05:05:26+00:00"
+  },
+  {
+   "kind": "video",
+   "title": "성한이 직접 참여한 골.유.박 기념 유니폼 출🌈시🌟임💎박",
+   "link": "https://www.youtube.com/watch?v=vF1yFCAYaG0",
+   "source": "SSG랜더스 유튜브",
+   "date": "2026-12-09T10:10:09+00:00"
   }
  ],
- "updated": "2026-12-22T03:57:51.017Z"
+ "updated": "2026-12-22T15:05:44.555Z"
 }
