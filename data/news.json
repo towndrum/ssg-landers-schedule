@@ -2,6 +2,34 @@
  "items": [
   {
    "kind": "news",
+   "title": "[부고] SSG 랜더스 윤재국 코치 빙부상",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSk5tUlp3SlJPS1ZWUU5lVUtGM3lHcWx4bkFLd09mMGxNaDJYVk80ZDNQak1JTGxJRGZsOW41eHVyanFmUE5yMlFTeXNnWjQ0WEtTU0tDUHNWTUlPeW5helpiYmkwT3VsUjFqbVJ3TDJuRXk5ZEI2elZrQzJ1UndfNkpQNNIBlwFBVV95cUxPZHRGVnhiTXdBZWloUm9rQmZ5R3BOM1Fzam5Vb2lmUjFtODVFbWxJcDY4b0p1elJvTjJGbHItR2Rnd2pKZmlpa0c5MXA3RnAtRkVmc2hxTzN4d3NoWjNQb3NxakNVQ3EyMlZaZDZ3OUpqc2tqc2oteXl2T1lHUFBBOU1MdHRxYXJZR1MxLXpjVU9fMVdXc1gw?oc=5",
+   "source": "Chosunbiz",
+   "date": "2026-12-23T02:59:00.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "[아름다운 이야기] SSG랜더스 김건우, 서구리틀야구장에 조명 시설 지원",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LZ2lIdC1kdzUwMDNGTWdpOXBMcXZGMWNOVTAxM0YtTWtzNWZfX3BQV0RGQ0ljN3M2eHlPa1VwZVhMUjdkZ1FtMVpuMklYdjlING00Zy1kNURFM1JvRllRY3AxY3dLV3RK?oc=5",
+   "source": "내외방송",
+   "date": "2026-12-23T02:19:41.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "중견수 4명에 180억 베팅…외야 한가운데가 갖는 가치",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQ25VMmYwVGswNmU0MFJscnRmb0RaY1h1TE05VTRiejlpOE5Td2ExWEFHZjBtaXQyU2V4M25iSzJsWkZHX0VPbTB5Mm5OQ1laM05lSTI1YWhPR2lGSjhaUVVDeXFoZkNWaFJoYWdONWFDcnVGLUg0ODRfYTVoNmN5MWdfQU5zbUxZdW51Qmdxb3dPcWl6eWVLNzNZZjFPV3l4Z3lycVFCNmd5djd4dVpQcGh3RkpVOEFnNDI4Y1hudnlXUXpocENyRllZR1Zwa2Fia3J5dm9nS0JqNEtZVVdqdUNTcmo5ay1CLS00SzNUa0NXQnp4VWZaQw?oc=5",
+   "source": "데일리안",
+   "date": "2026-12-23T00:59:00.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "‘2억 원 남았다’ 가장 뜨거운 KBO 오프 시즌→‘총액 1000억 원 임박’",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE05aFpLSDZ4c2V2YU41MUxYdmhEejdNV3BHNVFOSmpHTDRRb1U4al9id3A1R1BTWUNUcU9qZTdMRUhDeGNsMnRISGhEbTlDMDR1eWNOQkw1MlZaNXVUZkhXZWJWZmVLQlVtVkZuNDdyRWRSQQ?oc=5",
+   "source": "스포츠동아",
+   "date": "2026-12-22T21:26:35.000Z"
+  },
+  {
+   "kind": "news",
    "title": "이마트, SSG랜더스 FA엔 401억원··· 사원·대리에겐 권고사직 논란",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FUGVka2pHTE5uM0VPTHhnN0JYajZlcTBuc3JEaFpRSUp3S1lLTG5JN2EySXhiaU5fTDcxYUhtV3JhODRCX09SLUlCVF80NE55SmNTVUxJTlRsMUpid2V1VzUtVk1mWjAzcXJoUi12S3M?oc=5",
    "source": "인천투데이",
@@ -13,27 +41,6 @@
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXeFlHY1hjaHZBR0M2M3ctZmpHNjd5STJfV1pqcll6QzkycDE2RjlRWk5yYVRYTHRjanMzUVBQQzZtZ0lGTk52X2R5T3dyM2tlVjVialFQRUlqTWZpeXQ5Y0RJd1pteUUzX29ZY3BaWVVyNjVFc3AwT2paZ1FnQQ?oc=5",
    "source": "스포츠조선",
    "date": "2026-12-22T00:31:51.000Z"
-  },
-  {
-   "kind": "news",
-   "title": "12월 22일 쏠퀴즈 정답 ‘SSG 랜더스’…퀴즈팡팡·H포인트도",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WR3F4T1UydlQ1ajFIdk5tSW52VXJqQWdneXhEQXl4TmtmLXEyWlVVVF91WWRmSE42ZFBsZjQ0SjFNenNTZTUzdkVGZ2tuNzR3T1JkTnhqNjh4NGw2ajg5R1F6cVJGUQ?oc=5",
-   "source": "비건뉴스",
-   "date": "2026-12-21T23:10:48.000Z"
-  },
-  {
-   "kind": "news",
-   "title": "'쇼핑 끝' 두산 외부 FA 철수 선언! 구자욱-홍창기 놓쳤지만→단돈 64억에 공격 업그레이드 \"계획 범위 내 전력 보강, 감독님도 흡족\"",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMDFTaEpPdVRYQWZEV0hCQkk4M3YxVDJlQXpyU1M3LTlwN2NzWjQ4bFc1blJPbjdZOWdidGNTOXVjNzNIblRlbktFX2kzdlNueGJMSG56dzlvVVJ1akhLeTJqOGNfcmhnMTFlYjh4dXQtZTl2YVVxbmstV0xNbjdkTzl1NA?oc=5",
-   "source": "조선일보",
-   "date": "2026-12-21T16:13:00.000Z"
-  },
-  {
-   "kind": "news",
-   "title": "[송재우의 야구 직관]떠난 선수 향한 분노, 어디까지가 팬심일까",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OT0xSWmtucU5TemFKclN5YWNYWGRhU0FuWU5Hd2dvelRlYVZhOG1CUHZUVGZTZUg3YnVkWjFxcVJoY2hoZkRheUh2RzZCZjhCT2l3ZTZaTlg5S0laQU44dWFLZlVpcHBvUm1HbTdEclVqZUluSEHSAWZBVV95cUxPaFZnT2NoSndyVFNXc1ZwekhtYTc3TDRDS3R1VXZaMXZEb3o4RjBXY2Z5VnU1UTVmVTJWQjZFT1U4MFV4QUswRDBNNjRrUzl3ZkpPNTZCOWNxSlhoZ1VISjNPZGgtSVE?oc=5",
-   "source": "동아일보",
-   "date": "2026-12-21T14:00:00.000Z"
   },
   {
    "kind": "news",
@@ -51,10 +58,24 @@
   },
   {
    "kind": "news",
+   "title": "각자 내놓은 후보, 사령탑의 선택은 박시후…두 차례 KS 겪고 느낀 삼성의 투수의 중요성",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xYkNaVll0aWlYT3llOXFIeEZBa2hEWEoxR3VkS0l2OG1zRHFfQWItZmVrcE1KQV9kOGdQR1daQXBVMThOXy1QSVREMEYtbFNsdlZpYmxjSVJkZmxfbUHSAWNBVV95cUxNOVIwTFNMMGE4NEpnbVJYS2ZiT3dEVTR6ZHA0eVlvbXFnbXVwNmhfcTVRM1phdTZsdXNHZEN4eHRpQ0lvYzA2YVBwMEozb2I5cWVUTlU0QnBjN2tOc1pRNTRTeHc?oc=5",
+   "source": "스포츠경향",
+   "date": "2026-12-21T06:36:00.000Z"
+  },
+  {
+   "kind": "news",
    "title": "[스포츠10대뉴스] ⑤구자욱, 전격 SSG 이적…200억 건너뛴 프로야구 FA 300억 시대",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yS3k3MjJheTRueEFxTTFCNExuNXRkOGw1Wkl4NUtDUVR6U29IYkhHT1hNWXFyZXhoRC1KblpHVmIxZjJfRjEyMkxOWDVWRXl3UTlDbTFZMEY1OXPSAWBBVV95cUxQc1FFS3lnYy1GTkMwakNUQTBPMzFFbC1DQlY3M0ExMWNPZG12TFdRY3JBNTFZczRmN2ZjSkhLVkxocnN2R0t1eVRuNGFVMmM2UTVGUGxkN0wtYkpCbzllUHY?oc=5",
    "source": "연합뉴스",
    "date": "2026-12-20T10:47:00.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "내년 3월 20일 인천서 롯데 ‘이동욱호’ 출항",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43TmhwczA3RGtybXNoaFowenpaeGJXQnRDR0pnXzRib0tFcVA1Z2VDdW00TjZpdnlwWlhDY1JhX3cyZDltTXRTNFlIV0c1bF95SmlmWFQ2aFA3WDMtQmtoclR3Q29FQXV6RXpHUWJqRXR2M1Fi?oc=5",
+   "source": "부산일보",
+   "date": "2026-12-20T08:59:57.000Z"
   },
   {
    "kind": "news",
@@ -65,24 +86,17 @@
   },
   {
    "kind": "news",
-   "title": "SSG 정동윤, 치어리더 강지은과 열애…나란히 '스킨십 사진' 올렸다",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJeWRqN1kzdDVjZndaM256Q1IxSTdVcWNPdV90TW05OXJqYXNVMUZDbjk3bklScTd3WmxyS3NNR0xJTDk1UzR3ZTVxZXp3VkQwMzJIT2xhX0ZJMUFsMjNfRUJ5ME8?oc=5",
-   "source": "뉴스1",
-   "date": "2026-12-20T05:18:57.000Z"
+   "title": "[공식발표] KS 우승 이끈 '28㎝ 잠수함' 전격 호주行…\"한국 떠나 첫 해외 경험\"",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZUZQdURPajJEQnFoS0swV25FSmJMbjhtWXdaeFNDMXYteTNteE5YUlpGVG5FNldYVHViTFptR2dxR2FsSnJWNTB6Rm5oQnhRbUo2R0RkX0FwZ0lzcmRSdk5SckQ5dGltVExLVlhfQWNFS00yX2xOTlh2ZGtZNTB0elRmSQ?oc=5",
+   "source": "조선일보",
+   "date": "2026-12-20T06:32:00.000Z"
   },
   {
    "kind": "news",
-   "title": "삼성 숨은 우승 주역, 또 SSG로 떠났다…\"라이온즈와 함께해 행복했다\"는 김동호 코치",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RcWRLWWN0V29PdmR4Q1RISUE2TFN3T2dNeHhWR3dxcHVUR0EtSDI2ekxIeHpYdjVBS2ItNHVOVzZZMWxRT2t4eldBbkt3dC1nQWFaYnBUM1JscWhfTURSMlZwd2xmdUpheU5NUWxRWmo?oc=5",
+   "title": "[오피셜] \"한국 국가대표 영입했다\" 잠수함 투수 박종훈, SSG 방출→호주 멜버른에서 재기 도전",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5veXF2ODd3cFVwdDdLTHFHcTZWVjdoN0FPMnV3Y3pKWUdaeFNMNDA1S1RGemtYaWhCcnRkdnhFVEozZGhuT2hmVHhBUTJuSC0yTElLdWo1RnlwNGFsX1lMWFY3STRuRFozc0VJUWVUakk?oc=5",
    "source": "SPOTV NEWS",
-   "date": "2026-12-20T00:53:07.000Z"
-  },
-  {
-   "kind": "news",
-   "title": "'구자욱에 308억+내부 삼총사 단속' FA 철수한 SSG, 스토브리그는 끝나지 않았다... '외야+불펜' 트레이드로 빈틈 메울까",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5a3NLOWcyZHFXdHNzVlkyUzE3SEw0NFRRQ0NDbEhSbjNIRlpFUDNlYXdmYUgtaDQ3emFIdmJCNE9sRFQyWC1QVHZ6LVowV3ZaVjFFcGxoNWYxRHBlVG05UjB6Q0Vwalh6bEFwcU0ydG9yM1MxaUE?oc=5",
-   "source": "스타뉴스",
-   "date": "2026-12-19T16:21:00.000Z"
+   "date": "2026-12-20T04:14:10.000Z"
   },
   {
    "kind": "video",
@@ -90,13 +104,6 @@
    "link": "https://www.youtube.com/watch?v=FaOVQ1Ve-Os",
    "source": "SSG랜더스 유튜브",
    "date": "2026-12-18T09:00:55+00:00"
-  },
-  {
-   "kind": "news",
-   "title": "산타로 변신한 SSG랜더스 선수들…인천 아동 400명에 따뜻한 나눔",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45TjB0czdscHUxZTFoYmVYemJKOENDaV9ENTZBTFRxcVJYLXcyQVhnUkJ2ckx2Y3VNSldrcGhYYWtmUk9hT0d2UFIwMjBMNndfTU1JNDVaTUpkSGM?oc=5",
-   "source": "경기일보",
-   "date": "2026-12-17T07:27:13.000Z"
   },
   {
    "kind": "video",
@@ -120,13 +127,6 @@
    "date": "2026-12-11T08:44:18+00:00"
   },
   {
-   "kind": "news",
-   "title": "프로야구 SSG, 2027시즌 신임 주장으로 최정 선임",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qcGpRd2hWOEpKdVF3TnduT3NfZGN1V0pEeFpsajdBVFdaMWxvSVBrcXRXMFNobFFaNmlDOVJvOUJHOFFwTXRNX2lrQS1DZHBwSHdHLS1NZFVhRU3SAWBBVV95cUxPRGgxTTlxaUJsTXJCZDFGcGUxRlVoLXg5c2pTV0Zub29kS25OWTA2c3RPVFQ1RHo2b3Vhd29NcFZoRTJSQVE2b3ZSajd0UUh2YXU3bVJxSk1BOUwyQkhYWWo?oc=5",
-   "source": "연합뉴스",
-   "date": "2026-12-10T08:00:00.000Z"
-  },
-  {
    "kind": "video",
    "title": "WELCOME 구자욱✨ 입단식 LIVE",
    "link": "https://www.youtube.com/watch?v=x_YKIQH4O1o",
@@ -141,5 +141,5 @@
    "date": "2026-12-09T10:10:09+00:00"
   }
  ],
- "updated": "2026-12-22T15:05:44.555Z"
+ "updated": "2026-12-23T03:22:47.201Z"
 }
