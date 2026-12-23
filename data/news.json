@@ -2,6 +2,27 @@
  "items": [
   {
    "kind": "news",
+   "title": "'노시환 307→구자욱 308→김주원 310억→?' '야금야금' KBO 최고액 경신 릴레이…'내년 FA' 박성한 대체 얼마 찍을까",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00MWpqSk54d2lZZDhiOVFJRXhPQnlhRmRucVFvWW9pQmNjUENNb3F2ZGpZTUdDaDdJemZMODJGN0Q0ZmcxdkZXZ0M3VFN6N0pwX3JjbU5QLWpodnZaZGpCUXJtckstY3ZIcTNoOFNFSzhDRzhpNFllZHdJYVJHZw?oc=5",
+   "source": "스포츠조선",
+   "date": "2026-12-23T07:40:41.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "FA 1천억원 앞둔 프로야구 '쩐의 시대'…역대 최대 계약도 봇물",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FVGFMSEExeGRRMzlKTlh5OUtzOTVrNkZxZkxybFBjWkZFQlNuVmFrc0gyeU9WOVQ5Zm95M0Jfa19kdU1XNEpRRUNnQWZBQlpGbW1vSENHdWJHcEE?oc=5",
+   "source": "연합뉴스",
+   "date": "2026-12-23T06:50:29.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "[단독] '파격' NC, '국대 유격수' 김주원과 비FA 다년계약…ML 도전 전폭 지원 조항 포함",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WN2NQdzdhTF9ZR0duTmZOMnVDSHphSmRvZmp0aENwUlN3cW9CU0psaC1sbHEtNVFpYUNybWowR01aU19RcXZxVnc4cEFsWkI2anpKZ2JaVGgyWHhjcUM5a2l3TGRYQ3JxYkZtb1BFTGhYSzZnWUYtOWtRWXJ3QQ?oc=5",
+   "source": "스포츠조선",
+   "date": "2026-12-23T04:16:57.000Z"
+  },
+  {
+   "kind": "news",
    "title": "[부고] SSG 랜더스 윤재국 코치 빙부상",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSk5tUlp3SlJPS1ZWUU5lVUtGM3lHcWx4bkFLd09mMGxNaDJYVk80ZDNQak1JTGxJRGZsOW41eHVyanFmUE5yMlFTeXNnWjQ0WEtTU0tDUHNWTUlPeW5helpiYmkwT3VsUjFqbVJ3TDJuRXk5ZEI2elZrQzJ1UndfNkpQNNIBlwFBVV95cUxPZHRGVnhiTXdBZWloUm9rQmZ5R3BOM1Fzam5Vb2lmUjFtODVFbWxJcDY4b0p1elJvTjJGbHItR2Rnd2pKZmlpa0c5MXA3RnAtRkVmc2hxTzN4d3NoWjNQb3NxakNVQ3EyMlZaZDZ3OUpqc2tqc2oteXl2T1lHUFBBOU1MdHRxYXJZR1MxLXpjVU9fMVdXc1gw?oc=5",
    "source": "Chosunbiz",
@@ -37,17 +58,10 @@
   },
   {
    "kind": "news",
-   "title": "'동래불사동' 프로 스포츠의 겨울도 사라지고 있다",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXeFlHY1hjaHZBR0M2M3ctZmpHNjd5STJfV1pqcll6QzkycDE2RjlRWk5yYVRYTHRjanMzUVBQQzZtZ0lGTk52X2R5T3dyM2tlVjVialFQRUlqTWZpeXQ5Y0RJd1pteUUzX29ZY3BaWVVyNjVFc3AwT2paZ1FnQQ?oc=5",
-   "source": "스포츠조선",
-   "date": "2026-12-22T00:31:51.000Z"
-  },
-  {
-   "kind": "news",
-   "title": "최정·김광현, 일일 산타 됐다… 인천 아동 400명에게 선물 전달",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3ZFVGaVNNYVlFNmk0T3hyalI2QjYydnItYW9Sb2R5cG1KeEw1RFJRTmp5UFJNMGZlQ2JNOVVhdXg3YU5GTjJ3YXR0Y2d3TmpSU0ZUN3dNTEY2Y2tpZjJJN1B5eUROa0l1cmc?oc=5",
-   "source": "금강일보",
-   "date": "2026-12-21T13:15:00.000Z"
+   "title": "대형 계약과 함께 이어진 선행 소식…최지훈·구자욱·원태인·노시환의 릴레이 기부 행렬",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TSnIxUzIxWjluWDVtQ2hZVFhtWEJoOUZzU05jUkQySmdWTWRUTUZZTXpELUlNVjhJUVdwZlRrRko3b254eU1tT0tfaWpvanJqRG9lMzZENm5hTzZlVmJuVDNGeUI0ZTVHZUYyWWJha1h5QQ?oc=5",
+   "source": "스포츠동아",
+   "date": "2026-12-21T22:12:00.000Z"
   },
   {
    "kind": "video",
@@ -65,31 +79,10 @@
   },
   {
    "kind": "news",
-   "title": "[스포츠10대뉴스] ⑤구자욱, 전격 SSG 이적…200억 건너뛴 프로야구 FA 300억 시대",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yS3k3MjJheTRueEFxTTFCNExuNXRkOGw1Wkl4NUtDUVR6U29IYkhHT1hNWXFyZXhoRC1KblpHVmIxZjJfRjEyMkxOWDVWRXl3UTlDbTFZMEY1OXPSAWBBVV95cUxQc1FFS3lnYy1GTkMwakNUQTBPMzFFbC1DQlY3M0ExMWNPZG12TFdRY3JBNTFZczRmN2ZjSkhLVkxocnN2R0t1eVRuNGFVMmM2UTVGUGxkN0wtYkpCbzllUHY?oc=5",
+   "title": "프로야구 FA 22명 중 미계약자는 9명…성탄 선물 언제쯤",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjWVQySVduZ1RxVVhTRzJpUkp6RFNBODVGY01adFpGSE0wS0tORHU2TF9KVWhsUm4tcmxJemcweFlmM3h2QkNMRVFkTXdaSW9CeTdkOEpMTVRfRjA?oc=5",
    "source": "연합뉴스",
-   "date": "2026-12-20T10:47:00.000Z"
-  },
-  {
-   "kind": "news",
-   "title": "내년 3월 20일 인천서 롯데 ‘이동욱호’ 출항",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43TmhwczA3RGtybXNoaFowenpaeGJXQnRDR0pnXzRib0tFcVA1Z2VDdW00TjZpdnlwWlhDY1JhX3cyZDltTXRTNFlIV0c1bF95SmlmWFQ2aFA3WDMtQmtoclR3Q29FQXV6RXpHUWJqRXR2M1Fi?oc=5",
-   "source": "부산일보",
-   "date": "2026-12-20T08:59:57.000Z"
-  },
-  {
-   "kind": "news",
-   "title": "SSG서 방출된 잠수함 투수 박종훈, 호주 멜버른 입단",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16ZWtjbUJoR1JsMDE2ei1oQXBGSmpadTQ5ZGZjZ3RuRm1SVnhtbGdqNklaNXp0UURhMTdDSjduWFItdkFYbG16NlcwWGRhT0NZU0NkZFJRc1RMbVNVVzRFddIBeEFVX3lxTE85T0hkeWdTY0c2VG9ad2hqeUVTempPU0hVRU5ycXNIOGhQZ3FfbUwwMXdMZjg3VUg0TjRCRlNNQnpDNF8td3ZieHljV0VrSGpPSV9RczE0MjBITUFKNjlMWmw3UHhub0dPUEpUa0xPQTJJaVNIQ0ozUA?oc=5",
-   "source": "뉴시스",
-   "date": "2026-12-20T07:47:24.000Z"
-  },
-  {
-   "kind": "news",
-   "title": "[공식발표] KS 우승 이끈 '28㎝ 잠수함' 전격 호주行…\"한국 떠나 첫 해외 경험\"",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZUZQdURPajJEQnFoS0swV25FSmJMbjhtWXdaeFNDMXYteTNteE5YUlpGVG5FNldYVHViTFptR2dxR2FsSnJWNTB6Rm5oQnhRbUo2R0RkX0FwZ0lzcmRSdk5SckQ5dGltVExLVlhfQWNFS00yX2xOTlh2ZGtZNTB0elRmSQ?oc=5",
-   "source": "조선일보",
-   "date": "2026-12-20T06:32:00.000Z"
+   "date": "2026-12-20T04:28:26.000Z"
   },
   {
    "kind": "news",
@@ -104,6 +97,13 @@
    "link": "https://www.youtube.com/watch?v=FaOVQ1Ve-Os",
    "source": "SSG랜더스 유튜브",
    "date": "2026-12-18T09:00:55+00:00"
+  },
+  {
+   "kind": "news",
+   "title": "산타로 변신한 SSG랜더스 선수들…인천 아동 400명에 따뜻한 나눔",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45TjB0czdscHUxZTFoYmVYemJKOENDaV9ENTZBTFRxcVJYLXcyQVhnUkJ2ckx2Y3VNSldrcGhYYWtmUk9hT0d2UFIwMjBMNndfTU1JNDVaTUpkSGM?oc=5",
+   "source": "경기일보",
+   "date": "2026-12-17T07:27:13.000Z"
   },
   {
    "kind": "video",
@@ -141,5 +141,5 @@
    "date": "2026-12-09T10:10:09+00:00"
   }
  ],
- "updated": "2026-12-23T03:22:47.201Z"
+ "updated": "2026-12-23T14:58:23.221Z"
 }
