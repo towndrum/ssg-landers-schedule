@@ -2,6 +2,13 @@
  "items": [
   {
    "kind": "news",
+   "title": "[핌 포커스] 김주원이 쏘아 올린 310억…유격수 품귀에 치솟는 박성한의 가치",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hRW8zUDV1d0YzSzM5MVV3UG1kaEx6OHBMU2ZKcVhqR0ZVd2l4M3c2MlEzMWplb2RBbld3VmdHczh3Q1ZnYkJqQ21UQW1ITjVUWlVBTVpKWk9QUWNn?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-24T02:40:00.000Z"
+  },
+  {
+   "kind": "news",
    "title": "'노시환 307→구자욱 308→김주원 310억→?' '야금야금' KBO 최고액 경신 릴레이…'내년 FA' 박성한 대체 얼마 찍을까",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00MWpqSk54d2lZZDhiOVFJRXhPQnlhRmRucVFvWW9pQmNjUENNb3F2ZGpZTUdDaDdJemZMODJGN0Q0ZmcxdkZXZ0M3VFN6N0pwX3JjbU5QLWpodnZaZGpCUXJtckstY3ZIcTNoOFNFSzhDRzhpNFllZHdJYVJHZw?oc=5",
    "source": "스포츠조선",
@@ -9,17 +16,17 @@
   },
   {
    "kind": "news",
+   "title": "'307억→308억→310억' 도미노 경신…'2회 MVP' 김도영, KIA 다년계약 꺼내면 시작점은 400억?",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EYzFqZkxhYXdpdHBSYU1ZZWJfRW1NejJldENmVTA5eUdWbTVFTG1GeDdKUlZYRDJLNFJFQThjVDRZX2pMMS1XZUUtWXBFMEg0QWxTd1F0allPSzB4QkJXNGxmVDdpaV9uVmp0SXB4Ty01eThJcjdHNGVoX1JSdw?oc=5",
+   "source": "스포츠조선",
+   "date": "2026-12-23T07:09:09.000Z"
+  },
+  {
+   "kind": "news",
    "title": "FA 1천억원 앞둔 프로야구 '쩐의 시대'…역대 최대 계약도 봇물",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FVGFMSEExeGRRMzlKTlh5OUtzOTVrNkZxZkxybFBjWkZFQlNuVmFrc0gyeU9WOVQ5Zm95M0Jfa19kdU1XNEpRRUNnQWZBQlpGbW1vSENHdWJHcEE?oc=5",
    "source": "연합뉴스",
    "date": "2026-12-23T06:50:29.000Z"
-  },
-  {
-   "kind": "news",
-   "title": "[단독] '파격' NC, '국대 유격수' 김주원과 비FA 다년계약…ML 도전 전폭 지원 조항 포함",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WN2NQdzdhTF9ZR0duTmZOMnVDSHphSmRvZmp0aENwUlN3cW9CU0psaC1sbHEtNVFpYUNybWowR01aU19RcXZxVnc4cEFsWkI2anpKZ2JaVGgyWHhjcUM5a2l3TGRYQ3JxYkZtb1BFTGhYSzZnWUYtOWtRWXJ3QQ?oc=5",
-   "source": "스포츠조선",
-   "date": "2026-12-23T04:16:57.000Z"
   },
   {
    "kind": "news",
@@ -64,39 +71,11 @@
    "date": "2026-12-21T22:12:00.000Z"
   },
   {
-   "kind": "video",
-   "title": "최지훈과 원숭이가 싸우면 누가 이길까 | 훈련N분전",
-   "link": "https://www.youtube.com/watch?v=95AW0s8ObiA",
-   "source": "SSG랜더스 유튜브",
-   "date": "2026-12-21T09:02:11+00:00"
-  },
-  {
    "kind": "news",
    "title": "각자 내놓은 후보, 사령탑의 선택은 박시후…두 차례 KS 겪고 느낀 삼성의 투수의 중요성",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xYkNaVll0aWlYT3llOXFIeEZBa2hEWEoxR3VkS0l2OG1zRHFfQWItZmVrcE1KQV9kOGdQR1daQXBVMThOXy1QSVREMEYtbFNsdlZpYmxjSVJkZmxfbUHSAWNBVV95cUxNOVIwTFNMMGE4NEpnbVJYS2ZiT3dEVTR6ZHA0eVlvbXFnbXVwNmhfcTVRM1phdTZsdXNHZEN4eHRpQ0lvYzA2YVBwMEozb2I5cWVUTlU0QnBjN2tOc1pRNTRTeHc?oc=5",
    "source": "스포츠경향",
    "date": "2026-12-21T06:36:00.000Z"
-  },
-  {
-   "kind": "news",
-   "title": "프로야구 FA 22명 중 미계약자는 9명…성탄 선물 언제쯤",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjWVQySVduZ1RxVVhTRzJpUkp6RFNBODVGY01adFpGSE0wS0tORHU2TF9KVWhsUm4tcmxJemcweFlmM3h2QkNMRVFkTXdaSW9CeTdkOEpMTVRfRjA?oc=5",
-   "source": "연합뉴스",
-   "date": "2026-12-20T04:28:26.000Z"
-  },
-  {
-   "kind": "news",
-   "title": "[오피셜] \"한국 국가대표 영입했다\" 잠수함 투수 박종훈, SSG 방출→호주 멜버른에서 재기 도전",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5veXF2ODd3cFVwdDdLTHFHcTZWVjdoN0FPMnV3Y3pKWUdaeFNMNDA1S1RGemtYaWhCcnRkdnhFVEozZGhuT2hmVHhBUTJuSC0yTElLdWo1RnlwNGFsX1lMWFY3STRuRFozc0VJUWVUakk?oc=5",
-   "source": "SPOTV NEWS",
-   "date": "2026-12-20T04:14:10.000Z"
-  },
-  {
-   "kind": "video",
-   "title": "오늘 밤 지영 셰프가 만든 음식을 54000개 먹어주겠어 | 쓱튜브×요리하지영🍗",
-   "link": "https://www.youtube.com/watch?v=FaOVQ1Ve-Os",
-   "source": "SSG랜더스 유튜브",
-   "date": "2026-12-18T09:00:55+00:00"
   },
   {
    "kind": "news",
@@ -106,40 +85,26 @@
    "date": "2026-12-17T07:27:13.000Z"
   },
   {
-   "kind": "video",
-   "title": "송년회 대신 훈련회🎄🎅",
-   "link": "https://www.youtube.com/watch?v=mIrWQXzjlR0",
-   "source": "SSG랜더스 유튜브",
-   "date": "2026-12-16T03:00:18+00:00"
+   "kind": "news",
+   "title": "프로야구 SSG, 2027시즌 신임 주장으로 최정 선임",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qcGpRd2hWOEpKdVF3TnduT3NfZGN1V0pEeFpsajdBVFdaMWxvSVBrcXRXMFNobFFaNmlDOVJvOUJHOFFwTXRNX2lrQS1DZHBwSHdHLS1NZFVhRU3SAWBBVV95cUxPRGgxTTlxaUJsTXJCZDFGcGUxRlVoLXg5c2pTV0Zub29kS25OWTA2c3RPVFQ1RHo2b3Vhd29NcFZoRTJSQVE2b3ZSajd0UUh2YXU3bVJxSk1BOUwyQkhYWWo?oc=5",
+   "source": "연합뉴스",
+   "date": "2026-12-10T08:00:00.000Z"
   },
   {
-   "kind": "video",
-   "title": "엄마, 아빠, 으쓱이, 성한 : 이거지 | 박성한 골든글러브 유니폼 화보 촬영 비하인드",
-   "link": "https://www.youtube.com/watch?v=LOOjTRBZDK4",
-   "source": "SSG랜더스 유튜브",
-   "date": "2026-12-14T09:00:30+00:00"
+   "kind": "news",
+   "title": "삼성 떠나 SSG맨으로 첫걸음…구자욱 “비난과 조롱 모두 받겠다”",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xejZqU0dUbW9laFhRV19aMG5pbEZzSEFNQkxsRmE2ajZuMTZPV3VzbnRzTkFkZUpQa0JWTFh5dmkyUmhieEpsLVcwSXhMNVE5WFBSYjhB?oc=5",
+   "source": "중앙일보",
+   "date": "2026-12-06T08:00:00.000Z"
   },
   {
-   "kind": "video",
-   "title": "보고 싶은 얼굴들이 한자리에 다 모였다😮 구자욱 입단식&기자회견 비하인드",
-   "link": "https://www.youtube.com/watch?v=uKW8HFCdhfA",
-   "source": "SSG랜더스 유튜브",
-   "date": "2026-12-11T08:44:18+00:00"
-  },
-  {
-   "kind": "video",
-   "title": "WELCOME 구자욱✨ 입단식 LIVE",
-   "link": "https://www.youtube.com/watch?v=x_YKIQH4O1o",
-   "source": "SSG랜더스 유튜브",
-   "date": "2026-12-10T05:05:26+00:00"
-  },
-  {
-   "kind": "video",
-   "title": "성한이 직접 참여한 골.유.박 기념 유니폼 출🌈시🌟임💎박",
-   "link": "https://www.youtube.com/watch?v=vF1yFCAYaG0",
-   "source": "SSG랜더스 유튜브",
-   "date": "2026-12-09T10:10:09+00:00"
+   "kind": "news",
+   "title": "‘8년 최대 308억’ 구자욱, SSG행…“목표는 우승” [현장영상]",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fd0xCbmdsb2NBTzNGVG9MTGtWR0pXbkREYUNhYURpWDRVR3VRMFBJTF9JeXNocEVTeWJCTERiQnZEbkpJcUNYSFlWeDNUYzlUNnFRbTA1a094SDQ?oc=5",
+   "source": "KBS 뉴스",
+   "date": "2026-12-03T08:00:00.000Z"
   }
  ],
- "updated": "2026-12-23T14:58:23.221Z"
+ "updated": "2026-12-24T03:23:58.336Z"
 }
