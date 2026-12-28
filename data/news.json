@@ -2,10 +2,31 @@
  "items": [
   {
    "kind": "news",
-   "title": "'잠수함 투수' 박종훈, 호주 무대 데뷔전서 1.1이닝 1실점…엄형찬과 배터리 호흡",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByU05rRjVZZ05NbjNGQWU5aE51cGdNTzRjSU1HODA3eHBLRElMYWJ6M29HcU1adnk3TnhsRzFUVGdoaDNNTXZRNmUzVFV0MjZtNmFvamtfdmpXUUVy?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-27T13:04:00.000Z"
+   "title": "한화 스프링캠프 명단 이미 나왔다…선발 로테이션 네 자리는 굳건, 5선발 주인공 누가 되나",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SdzkzaEFBVUNLOHIwdm9NTWtnS1F3Q2dLekxUQmtDX3FGaTlXWlViVmdkYUVqY3o1YUVVU0tWOGRONUJCOHhTa2gydWNUMk5NY1hPcXdZM1M0Ul9zSVlnOVNB?oc=5",
+   "source": "미주중앙일보",
+   "date": "2026-12-28T01:40:00.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "308억 구자욱도, 우승 청부사 패덱도 떠났다… 하지만 삼성은 생각보다 훨씬 잘 버텼다",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52TGR6Y2FFYk1oT2ROMkZrcDhBSFZURzF3RjROQzQ4WUxhVzl1dmsyaHRKM2loWGFjX0diaWlsQXQyU2xwb0x4cWFPQlhPOVlnbUpiR3dZeXhEUQ?oc=5",
+   "source": "파이낸셜뉴스",
+   "date": "2026-12-28T00:00:00.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "\"구자욱도 쉽지 않았다\" SSG 박성한 비FA 계약은 가능할까, '인생역전'OR '위험분산' 고민은 시작됐다",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBScDZ5VDNaRHpmR3dnS01MWXdsd25CREoyaUJqNE1MNHpaMWIzWnBRRURsNDBrY3ZsUXUzQURqRzcwMVU5R2dLVmdCcU0xdlJrSzE1aHB5ZmtZZk1NcERndHlZSUQ2Skc3cmfSAW9BVV95cUxQX3VhamNHY2ZqSDd0Q2N0M2paSXRXbGM2WXQ4V0Fkem9wOGhqaUxiWGtJMmZDZzhZbV9FT20tNzUtVzdleTlGaFhZUjBfeldpQUZoZVZCODRJYlkxamVPb3BXQ0dKai1XR29qSnhnWk0?oc=5",
+   "source": "머니투데이",
+   "date": "2026-12-27T19:03:00.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "김광현 빼면 3년간 '0명'…동반 국대 승선한 3총사, 이들까지 터지면 SSG 진짜 우승후보다",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NWm9uTGVJNWVwQkNaTFd2T1NpWG50M0ZlaWI3THc0M2JIRDd0akpzZXJhUWUwQkJMZ2lQbzJyazB0Y3pQSjBYNEh6cUh1WFV4ekRnNw?oc=5",
+   "source": "www.xportsnews.com",
+   "date": "2026-12-27T15:14:57.000Z"
   },
   {
    "kind": "news",
@@ -13,13 +34,6 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hY3gxNEZ2TGVHcjdPX284MHRKdFVPQ2c4NlQ1ajgyQzRmdW1vSmVmTHJ2NlJDYUZtdUpKbGtMTGswbDg5OFFvM3RlWlJtVTB2QWtOREQ0QnM1SmpSeU12TTRQUjVoZWgwcWRDUTIzTHFqZw?oc=5",
    "source": "스포츠동아",
    "date": "2026-12-27T05:24:54.000Z"
-  },
-  {
-   "kind": "news",
-   "title": "프로야구 흥행 과실, 상위 1% 선수들이 다 먹는다",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5VjRReE41MjlzTldxWm5mcFRjZFlQYUd1MHdHVVFyNXpTWTkxWHRrQnAyVUgzRmdzelBPeG5md1hCZ2ZiQm1FRjBqSmJEOVk3a1pyY0dEUWhqOVFGYzU1QVV3?oc=5",
-   "source": "미주중앙일보",
-   "date": "2026-12-27T02:00:00.000Z"
   },
   {
    "kind": "news",
@@ -34,13 +48,6 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01cmlVcndvOWFPQ1F4a1dkQ0xwTmJ4c29QMmRiRU9UWEc2WU9xcjVxX2dCaFpxREEtNUN4R1BXVHZhMWd2MERLMXo3djlFMGJWRldNVVM4SXlJWFZ0YmMyV2hRREVXMmdORHlaYS1VOHI?oc=5",
    "source": "SPOTV NEWS",
    "date": "2026-12-26T23:43:30.000Z"
-  },
-  {
-   "kind": "news",
-   "title": "'깜짝 발표' 방출 통보에도 두산 사랑 여전하다니…\"정재훈 팀장님이 '스스로 공 놓지 마' 뜨거운 말씀을, 베어스에 좋은 소식 전해 기쁘다\"",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1M1JkZm1aZzNHM3dfa20zRHJzcWQxT0IxS2tXYlIzS2hlendFU29rQ09TaXdSc2M0TWRtOWw0ZDRXTDhPRDJVR29qR3BXY21vVlZpQkhFTEx3RERWN0Rzeg?oc=5",
-   "source": "마이데일리",
-   "date": "2026-12-26T23:41:00.000Z"
   },
   {
    "kind": "news",
@@ -86,13 +93,6 @@
   },
   {
    "kind": "news",
-   "title": "\"은퇴하려고 고향 갔어요\" 난치병 걸렸던 선수가 KBO리그행, 이건 기적이다",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY3JHUHd0eVRFSHIyWjR6X01IQWszY2JJRjRwVWIyX3BaaDZhR0NpekVHNDFFc3B1TXBaTWVlX0l5cjJKY05ZNzZIek1OTjRkSm5WNmJITjI5Zk9Tc0NhcnpSYjRUaml0V1paaDctbU5BWURoSjJDRXZvVll3WllsbXoyUQ?oc=5",
-   "source": "조선일보",
-   "date": "2026-12-24T08:11:00.000Z"
-  },
-  {
-   "kind": "news",
    "title": "[부고] SSG 랜더스 윤재국 코치 빙부상",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSk5tUlp3SlJPS1ZWUU5lVUtGM3lHcWx4bkFLd09mMGxNaDJYVk80ZDNQak1JTGxJRGZsOW41eHVyanFmUE5yMlFTeXNnWjQ0WEtTU0tDUHNWTUlPeW5helpiYmkwT3VsUjFqbVJ3TDJuRXk5ZEI2elZrQzJ1UndfNkpQNNIBlwFBVV95cUxPZHRGVnhiTXdBZWloUm9rQmZ5R3BOM1Fzam5Vb2lmUjFtODVFbWxJcDY4b0p1elJvTjJGbHItR2Rnd2pKZmlpa0c5MXA3RnAtRkVmc2hxTzN4d3NoWjNQb3NxakNVQ3EyMlZaZDZ3OUpqc2tqc2oteXl2T1lHUFBBOU1MdHRxYXJZR1MxLXpjVU9fMVdXc1gw?oc=5",
    "source": "Chosunbiz",
@@ -124,7 +124,7 @@
    "title": "산타로 변신한 SSG랜더스 선수들…인천 아동 400명에 따뜻한 나눔",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45TjB0czdscHUxZTFoYmVYemJKOENDaV9ENTZBTFRxcVJYLXcyQVhnUkJ2ckx2Y3VNSldrcGhYYWtmUk9hT0d2UFIwMjBMNndfTU1JNDVaTUpkSGM?oc=5",
    "source": "경기일보",
-   "date": "2026-12-17T07:27:13.000Z"
+   "date": "2026-12-17T08:00:00.000Z"
   },
   {
    "kind": "video",
@@ -141,5 +141,5 @@
    "date": "2026-12-14T09:00:30+00:00"
   }
  ],
- "updated": "2026-12-27T14:40:07.539Z"
+ "updated": "2026-12-28T02:54:00.615Z"
 }
