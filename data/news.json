@@ -2,17 +2,59 @@
  "items": [
   {
    "kind": "news",
+   "title": "구자욱 308억원·원태인 195억원 둘이서 49.4%…사상 첫 FA 1000억 벽 뚫었다' 역대급 돈 잔치",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VWVVvLWxYdUZJNEdDeGR2TFltSEhmbTJGd09Bb3pXRmNaVk1RWm04MUQ4LTZ1RnVQTHFPZjgyS2tkdVpEakVobWNRaEVUVEVzdXhUSE9KNHBnUlFxT0hWa1lVT0hLeUZSUGJKSmcyMjI0dG93Skt4NFhIWElNdw?oc=5",
+   "source": "스포츠조선",
+   "date": "2026-12-31T15:06:08.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "'대반전' SSG 떠나는 문학에 또 돔구장 짓는다고? 왜 대구, 수원 탈락했나",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUzJBc2ZPbDNveVAtal9YeTd1V09nV0Y4dkNfZ19lRHpPS0E0NTl2LUJjNHF2QTFudUF0ek12V2hOTDVTSGZzZmNQaGxfZE95WlhyWFFuTThFckVvbGpXdW1McFl5b0hRV1h1UHROSnN6eUEzN0JHMFVIakl0NlNRcklUTQ?oc=5",
+   "source": "조선일보",
+   "date": "2026-12-31T09:06:00.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "SSG 김광현·노경은·최정 '워밍업'…미국 플로리다 '재활 캠프' 돌입",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtaGU3VnplWXdUWWdZbEJobTJ6OEN4dkM5VW1VMXBrQnkyam1hSm9JMzRyM3pMLUxSeTlFTG5sZXZIWjNWdDFEZXdYcU1RTGR6SzhGcGc5YjhJYWJGTkg5eEdFdC0zYUU?oc=5",
+   "source": "청년일보",
+   "date": "2026-12-31T06:59:25.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "'마침내 FA 1000억 돌파' SSG 401억-LG·롯데 '0', 6명은 해 넘겨→구단·선수간 격차 심화",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oa1RxVHB2YVNMT0Fsc2ticE9ZQy1fVENDenI2blQzSHBvUEFabG1EaDFBWW1BRkVPU3pSenhZTFZNUTZ5Z0dTb3h2aTVobTlDTnRsWnpPTTdRQk4yYTRqeWFLLXdDbEw1UlHSAW9BVV95cUxQOEpjSWtMU1pXbjZJWGw0NWE5d3V4cU5RVlNaXzA1dDJJa1YyNUVqSVFINTk2UFZaQUVFRTRQdU5SUjc1Q05URUR0TVhEcFBhYTh3QlNxLUdoYVBsTU5JakxQYzJORDlRWHZtLV92ems?oc=5",
+   "source": "머니투데이",
+   "date": "2026-12-31T06:12:45.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "김주원 310억 계약에 치솟은 KBO 유격수 몸값… SSG 박성한은 얼마 받을까",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uOW83MXJyUE4wQkJmV2d1bnNpc1BfcHFxWVZVdzhteWFjRGNCbHpKMXMwYXU2VXcwQnY0dGYyejlBVk9hdGlkTjVoRGhERHNjT2xTSHpEZ2EzLVY4TjFKQmF3TUN2QQ?oc=5",
+   "source": "파이트타임즈",
+   "date": "2026-12-31T06:05:00.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "‘2027시즌 대권 도전 위해’…김광현·노경은·최정, 美 재활캠프서 복귀 준비",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yUFUzQWJDazVmRTU1dy1xRTQ4d0xIYmhKV2Z6eVFXblR5ejdLWDNpbm9BQ0wxZWlhckZoYXJRZjVqZXNaamVXTFZEUEVWdFNVRkZ4YkU2M3AxajNFYUU1SFVjbDl0MllydmJzX2ZyN1TSAXRBVV95cUxQbGd2QVl3aC1PcjR4dTByUFNnejBvay0wblAtQmQyWWdZeGJhLUJMelVzWnZHLUprY1dPSkQzelAwbzF1a1huS0NRd2V3RUpYSG5YU2o3VzVLbHRSdVJvR3RMa3RISFlYdklfVUJQMUEtX3h2Qg?oc=5",
+   "source": "스포츠한국",
+   "date": "2026-12-31T06:00:00.000Z"
+  },
+  {
+   "kind": "video",
+   "title": "2026 SSG LANDERS Recap🎞️",
+   "link": "https://www.youtube.com/watch?v=GSS6_2uLAg8",
+   "source": "SSG랜더스 유튜브",
+   "date": "2026-12-31T03:00:28+00:00"
+  },
+  {
+   "kind": "news",
    "title": "’SSG 베테랑 3인방’ 김광현·노경은·최정, ’재활캠프’서 복귀 시동",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iSEwwYkVJZ3RETllrR3I4QU1vUkpSclJHSURkQzRVVXViTWk1UnpQUkxYaWpkMEotdV90ZURqUEpuOUE1SURhSk03REdlSUlmcGRFVklvUkMtZGNVY0gyVDlwOEJaSnM?oc=5",
    "source": "연합뉴스TV",
    "date": "2026-12-31T02:28:00.000Z"
-  },
-  {
-   "kind": "news",
-   "title": "'김광현이 막내인 캠프라니' 수술한 베테랑 3인방, 미국으로 먼저 떠나는 이유",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRDFmalM0RzNQWkZsRjRSYkx4anp3ZjVUcnhLMm9CYW5jT244RUw0YlR2cFItckRhYVRhVWFKWnNyZzRPcG9WVU5jLW5HQ2N1NzJkdG45M04welY4QjZ6cVRWaXQyejFKa2tncFFCWkNOc09hYkpIY0c5VUR5OVBHT0EwWQ?oc=5",
-   "source": "조선일보",
-   "date": "2026-12-31T02:08:00.000Z"
   },
   {
    "kind": "news",
@@ -37,13 +79,6 @@
   },
   {
    "kind": "news",
-   "title": "추신수 SSG랜더스 보좌역 부부, 한부모가정에 5000만원 기부",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wbVdrdGtQUUFHVzhDOHF1dU8xTGI1TU5GUW5JazN1S2l1cFFSZjNaOV9xVzdnSE0zeVNWal9udXJQeS0wVU9JbXIyT0dETWw5Y1NNNkFPcHVNcHhJa2NSdWRTd3RfY29UWUxPOWk3WnI?oc=5",
-   "source": "인천투데이",
-   "date": "2026-12-30T06:45:40.000Z"
-  },
-  {
-   "kind": "news",
    "title": "'일찍 잔류 계약' SSG 최지훈 \"진심으로 팀에 남고 싶었어…후회는 없다\"",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SUmt5bzJEUzhpX2NrM3I3M0RoV0huVFhXUHM2QlpxWDRMWDhSbTZxbUczQldFRGlZY04ybWN2ckE3bEVYaDVXWGxqMnpLZnVkUTJzX0x6ZWh4VXo2eHFYVdIBeEFVX3lxTE85Q2ZObjh6SUFPbGtfYnNfbnhsSGRTcEpsT0pfeGVoZzlkQmtDLWZhSm5pT094S3dLdmRaWWVvZmpWMjBwcG9MZ2FGbTg0RTN0TER4eEpCT19LdzRnWUZmbndEM1FLY3ZZdC1pMVp6VmFacl9rS1Q4OA?oc=5",
    "source": "뉴시스",
@@ -58,13 +93,6 @@
   },
   {
    "kind": "news",
-   "title": "“꾸준히 ‘평범한’ 게 비범한 것”…SSG의 다음 과제, 박성한의 잔류",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12SjFBWXloUHdSYUtpSmQ4OGVpdXdoSkZwQXhTWm92aFZPNlpuckRnbkJsbXlCeDYtZnlBdTN3V2Z6LWZQY2VFSEFTOVRhTlk5akg2MjNzV0ZCRlQ0WkHSAWNBVV95cUxNckFZVU5DNXNVUWJuR19rSkwxZDNSUThXS2tfZmxTRlpqVk5ydUd2OU4tU1JZeEJ3ZU5ub1NocXRIMnpVUHM2WWo1Q3hhdDA4dkhZU0t3QjlZVS1IUDFFSEQzMVU?oc=5",
-   "source": "스포츠경향",
-   "date": "2026-12-30T03:58:00.000Z"
-  },
-  {
-   "kind": "news",
    "title": "SSG 추신수 보좌역 부부, 한부모가정에 5000만원 기부",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSMUotUUN0VWllOHJwd1J4MFE0aXVBc3M3djkwSXZxWWZmc1VFMlV6azNsV3dFRGZfOU5VV2VXY29wVUNOQlhzdGo2LVBvTVQ5RjFnT05Rd0tmNkhhYjg2NtIBeEFVX3lxTE9DV2pfQ3A5eHh3MUlpMmYtZExtNkMxZWcxZ1U1eWNWc0RXN2VlQ1pMa2U0eWdyYWM1VFZRMGJVZjZZQTJFXzltV1k2T2NfU3lCcXRBazdBVEhCMkxkNC1KZ0tjMVF4aU9RZUprTHVVcVFrUjF2S3FBag?oc=5",
    "source": "뉴시스",
@@ -72,10 +100,10 @@
   },
   {
    "kind": "news",
-   "title": "SSG 보좌역 추신수 부부 \"5천만원 쾌척\"…한부모 가정 후원",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10RE8wYWZEN1Q4MjJRNHhZbmg5RjRVdTRRbzJpY1JYUjRuaWMwQ0hRa0R4dFFlYWNBaWxmdmdzWnFmYzlJM29SeTVSS0xrazVIQXRYbXNRWFFwUjUtXzZoN2ZaMExzWEU?oc=5",
-   "source": "청년일보",
-   "date": "2026-12-30T01:39:00.000Z"
+   "title": "'뜻밖의 이적' KIA 1순위 됐다, 왜 트레이드 주역인지 증명하나…\"진짜 완벽하게\" 감독은 이미 주문했다",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LOHdEUkRka0x5TEh1aG1ubFBXU2ViS2xiaE41YmdyNzJqanJlaE11eEpDQnlrV0pDR21nZXRMMjZkVENta3VDa3p1UXhxOGpWR1VzM196SUNtNU1ONlVsQ2tSTklIY2VXLUQ1LWV2T2QwSG5BeDFqMnlFNjFrZw?oc=5",
+   "source": "스포츠조선",
+   "date": "2026-12-29T10:25:00.000Z"
   },
   {
    "kind": "news",
@@ -85,26 +113,33 @@
    "date": "2026-12-29T05:54:18.000Z"
   },
   {
-   "kind": "news",
-   "title": "“2028년 SSG 돔구장 스타필드 청라 개장 앞두고 교통대란 우려”",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JTDVjY1JBTXJKUVRkQzRIRTBWdzktSWxVTkM1VFNjdGNsd2dYQ3dWQWVCS2x1M1R1OVNFUXJMV0lnVm9MU2Zhb25JZTc0SzhkbG4yWVYxbmc1WUdZdjd6OUJoa0NEb0pxcUdTdUlNcVg?oc=5",
-   "source": "인천투데이",
-   "date": "2026-12-29T05:45:21.000Z"
+   "kind": "video",
+   "title": "분명 웃고 있었는데 왜 눈물이 나죠?🥹 에쓱파 여행 EP.2",
+   "link": "https://www.youtube.com/watch?v=PthQjZtWLIg",
+   "source": "SSG랜더스 유튜브",
+   "date": "2026-12-28T11:20:36+00:00"
   },
   {
-   "kind": "news",
-   "title": "\"눈물도 났다\" 구자욱 보상선수, SSG 떠나며 털어놓은 속내 \"기대 못 미치는 모습 보이고 싶지 않아, 더 이 악물고 노력하겠다\"",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42SUhjN3JKZG5FeUljMXVpTFNJREdEU0RjbURGZkI4dzBBSUVNSGstOXBhajVDWjg5RnFQMDRJXzNudlFKX3Y0dlJiQXBKaU43VkNZaGJCSjhBdkdZN1d3RjJUYTVnQ0YtNEHSAW9BVV95cUxQZzlTOHNheGVDZ1F2TFJuX052bmk0ZlZibzFKai12bVJnZ0JyU0xGeFloc0N4SkcwTWotZUkwal9XSE4yWkJpOUZ6eEtfSWlaU1A5a3kzQlVOaUItUWJ4Z3JJTk9PVVVDNVNkQ0p5MFE?oc=5",
-   "source": "머니투데이",
-   "date": "2026-12-29T02:57:00.000Z"
+   "kind": "video",
+   "title": "💥초고속 배신과 맹비난의 현장이 끝없이 펼쳐지는💥 에쓱파 여행 EP.1",
+   "link": "https://www.youtube.com/watch?v=vlG5BLGNroc",
+   "source": "SSG랜더스 유튜브",
+   "date": "2026-12-25T11:10:16+00:00"
   },
   {
-   "kind": "news",
-   "title": "\"구자욱도 쉽지 않았다\" SSG 박성한 비FA 계약은 가능할까, '인생역전'OR '위험분산' 고민은 시작됐다",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lTWcyTXVLYUtyU0FnZUpIQnctbWNzdHNMWnZXVEFDdTRCWEtHV3UzVmxSaDlnZXhBQ0dsYmhvaFRJQXNUdWs2cTE1ZUdZNGR4UHBROGFldHMwYV9udUktN0VudU1lWlgxejBoMzBSWmVFekx3aWc?oc=5",
-   "source": "스타뉴스",
-   "date": "2026-12-27T19:03:00.000Z"
+   "kind": "video",
+   "title": "랜더스와 함께하는 특별한 발걸음, 펫 프렌즈 캠페인 🐾",
+   "link": "https://www.youtube.com/watch?v=fjWRPFkAjVc",
+   "source": "SSG랜더스 유튜브",
+   "date": "2026-12-25T07:00:01+00:00"
+  },
+  {
+   "kind": "video",
+   "title": "설렘 가득한 크리스마스, 산타 랜더스가 전한 특별한 선물 🎅🎁",
+   "link": "https://www.youtube.com/watch?v=2K1UOzZ8lrI",
+   "source": "SSG랜더스 유튜브",
+   "date": "2026-12-25T05:00:01+00:00"
   }
  ],
- "updated": "2026-12-31T03:44:23.293Z"
+ "updated": "2026-12-31T15:25:53.949Z"
 }
