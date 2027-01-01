@@ -2,10 +2,24 @@
  "items": [
   {
    "kind": "news",
+   "title": "SSG랜더스 김광현·노경은·최정, 美 플로리다서 재활 담금질",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GWUF0WVZhZjZnUHJTOWotb1pEMHpIaE9sQUVib05wTnFnMnFtUUJWbnB4c1lEZ015cnFObmJkVnNDRnBQNnRZenFRbjdud1ZCUkZaZGstUDZjSGtGbWE2dzI5MlBaVktZczlCb003NA?oc=5",
+   "source": "기호일보",
+   "date": "2027-01-01T01:37:00.000Z"
+  },
+  {
+   "kind": "news",
    "title": "구자욱 308억원·원태인 195억원 둘이서 49.4%…사상 첫 FA 1000억 벽 뚫었다' 역대급 돈 잔치",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VWVVvLWxYdUZJNEdDeGR2TFltSEhmbTJGd09Bb3pXRmNaVk1RWm04MUQ4LTZ1RnVQTHFPZjgyS2tkdVpEakVobWNRaEVUVEVzdXhUSE9KNHBnUlFxT0hWa1lVT0hLeUZSUGJKSmcyMjI0dG93Skt4NFhIWElNdw?oc=5",
    "source": "스포츠조선",
    "date": "2026-12-31T15:06:08.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "'무려 1000억 콸콸콸!'…역대급 FA 시장, 어떻게 가능했나? '닥치고 우승, 무조건 성적'→미래보다 당장 내년 승부 목표",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pMlVXTkc1YkQxd2l6Q0gxbHBRdHFNVHFWSjVwQkhiMmZ4dHU3TmZ6bG44ZFFMbmE0OFRlMXlCRk96QUY3dXNUUThUajN2emp0a2RQcQ?oc=5",
+   "source": "엑스포츠뉴스",
+   "date": "2026-12-31T09:32:56.000Z"
   },
   {
    "kind": "news",
@@ -43,25 +57,11 @@
    "date": "2026-12-31T06:00:00.000Z"
   },
   {
-   "kind": "video",
-   "title": "2026 SSG LANDERS Recap🎞️",
-   "link": "https://www.youtube.com/watch?v=GSS6_2uLAg8",
-   "source": "SSG랜더스 유튜브",
-   "date": "2026-12-31T03:00:28+00:00"
-  },
-  {
    "kind": "news",
-   "title": "’SSG 베테랑 3인방’ 김광현·노경은·최정, ’재활캠프’서 복귀 시동",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iSEwwYkVJZ3RETllrR3I4QU1vUkpSclJHSURkQzRVVXViTWk1UnpQUkxYaWpkMEotdV90ZURqUEpuOUE1SURhSk03REdlSUlmcGRFVklvUkMtZGNVY0gyVDlwOEJaSnM?oc=5",
-   "source": "연합뉴스TV",
-   "date": "2026-12-31T02:28:00.000Z"
-  },
-  {
-   "kind": "news",
-   "title": "'사라졌던 SSG 베테랑' 김광현-최정-노경은, 이 갈았다... 무려 '15박' 美 재활 캠프 차린다",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBORGlXaWtYNjRXRG1oY2JrUE5hTmV4aUtUQWN1ekN4cS1qdEdxMVpQM1AxbDNPRi1YX2ptQWtUM2dYS1pNYWlOWTI4RS10M3ZrQm1aVjdTUmEtYXNsYTFPTFBlQTE1ckNvT1HSAW9BVV95cUxOd0pfOUJYci1TWnZ5MDBxa2dfQ0ZyTS1iUERvNF91SjVKTlo2UXZGMi1CRklJb2NUak92OEdEZWxuU0xscWhnem1aTm03U2FFdUFtd1RfYWp4dTVrR1QxSUc1dld2cFB0djByVDF1ODA?oc=5",
-   "source": "머니투데이",
-   "date": "2026-12-31T01:40:28.000Z"
+   "title": "SSG 랜더스 김광현·노경은·최정, 미국 재활캠프서 복귀 시동",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44WGtsOWFCYnN3eGpzTUtJa1VvUjRLMmZ6cG5SS3A3bFlFWU1zdWY5aFJVWnZZSkFiSS1ZWUl3b1Q4SDFhU0NuSnZ1YjhyUEQtYXh2M0VPdGk2YmvSAWBBVV95cUxQMDdfOVNrY0Q4UFNyR0gxVVZsZ1Z0YXFEaFNwMW5oSnJVZ2toWVI5VmFhazZqS3lhdXFJQ3NRNlVGSmt6ejFEeVBDNzNiLUxWUkVxR05ZTlFkRDNZRHU1Y2U?oc=5",
+   "source": "연합뉴스",
+   "date": "2026-12-31T01:14:23.000Z"
   },
   {
    "kind": "news",
@@ -79,24 +79,17 @@
   },
   {
    "kind": "news",
-   "title": "'일찍 잔류 계약' SSG 최지훈 \"진심으로 팀에 남고 싶었어…후회는 없다\"",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SUmt5bzJEUzhpX2NrM3I3M0RoV0huVFhXUHM2QlpxWDRMWDhSbTZxbUczQldFRGlZY04ybWN2ckE3bEVYaDVXWGxqMnpLZnVkUTJzX0x6ZWh4VXo2eHFYVdIBeEFVX3lxTE85Q2ZObjh6SUFPbGtfYnNfbnhsSGRTcEpsT0pfeGVoZzlkQmtDLWZhSm5pT094S3dLdmRaWWVvZmpWMjBwcG9MZ2FGbTg0RTN0TER4eEpCT19LdzRnWUZmbndEM1FLY3ZZdC1pMVp6VmFacl9rS1Q4OA?oc=5",
-   "source": "뉴시스",
-   "date": "2026-12-30T06:41:39.000Z"
-  },
-  {
-   "kind": "news",
-   "title": "SSG랜더스 추신수 보좌역 부부, 한부모가정에 5천만 원 기부",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wWHFRc0NscUg2Zmo1NHdlT2xkbjJtYWMxUFQwZzNzb2RGQjRPcTNBRDdtSkxGNUdOeUlyVkdHNlIwMF9WNmxCRExLM1lId250bjVLMllrMWVVTzRKbjRvR1lteDBKY1lFd0ZJYUxNYw?oc=5",
-   "source": "기호일보",
-   "date": "2026-12-30T04:29:47.000Z"
-  },
-  {
-   "kind": "news",
    "title": "SSG 추신수 보좌역 부부, 한부모가정에 5000만원 기부",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSMUotUUN0VWllOHJwd1J4MFE0aXVBc3M3djkwSXZxWWZmc1VFMlV6azNsV3dFRGZfOU5VV2VXY29wVUNOQlhzdGo2LVBvTVQ5RjFnT05Rd0tmNkhhYjg2NtIBeEFVX3lxTE9DV2pfQ3A5eHh3MUlpMmYtZExtNkMxZWcxZ1U1eWNWc0RXN2VlQ1pMa2U0eWdyYWM1VFZRMGJVZjZZQTJFXzltV1k2T2NfU3lCcXRBazdBVEhCMkxkNC1KZ0tjMVF4aU9RZUprTHVVcVFrUjF2S3FBag?oc=5",
-   "source": "뉴시스",
-   "date": "2026-12-30T03:28:53.000Z"
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByRGUtdFlVbk4xYUlMWWozemp0RnR3MWRWUGVlakExRmJld2gtamhXY3dJcHhhSGthX2xrYzVPdHZvajRmT1NpSlRsUUFQWVRnMTNxeUhrQUx6Q0xXY1VFTXROZ05vODBIMGdUNFVnUzVYV2Y10gFmQVVfeXFMT3cwZGd4U2ozQTZRT3Z6QnRCdkhFb3NqY21JUmhBUWdweDA3WGIzRWtwWF9lRUZvX01EcHI0cUg4QzVuSlFvVFZLWWZvb2ZmN293SkE2UmVSMGhlcWxhQWhwVVpkWkN3?oc=5",
+   "source": "동아일보",
+   "date": "2026-12-30T03:40:12.000Z"
+  },
+  {
+   "kind": "news",
+   "title": "[오피셜]와! 기부액이 강남 아파트 한 채 값…추신수 보좌역, 이번엔 한부모가정에 온기 전달",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxc2toQ1BEX2lnOEZzUFI4RDM5VFpjRTRRZTFYNGlPVktyRk1ZYi12M0lwZHVyeVhQaGMxbVFNY0x4azlKMGpOWHRKQnhQZHlVanlUQXV3?oc=5",
+   "source": "네이트",
+   "date": "2026-12-30T02:52:00.000Z"
   },
   {
    "kind": "news",
@@ -111,35 +104,7 @@
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41VW5pZkw3ZGtNODZaeFpkQ05RNDBndHFBVmJoSFFNM2pFUmRkOGplOHB0TGxKTHZUZHc3N0hYT05EVHQ3MmdwM0kxbm8wMVE2N01fU2ttV1NnaThSUlRVMzBn?oc=5",
    "source": "스포츠월드",
    "date": "2026-12-29T05:54:18.000Z"
-  },
-  {
-   "kind": "video",
-   "title": "분명 웃고 있었는데 왜 눈물이 나죠?🥹 에쓱파 여행 EP.2",
-   "link": "https://www.youtube.com/watch?v=PthQjZtWLIg",
-   "source": "SSG랜더스 유튜브",
-   "date": "2026-12-28T11:20:36+00:00"
-  },
-  {
-   "kind": "video",
-   "title": "💥초고속 배신과 맹비난의 현장이 끝없이 펼쳐지는💥 에쓱파 여행 EP.1",
-   "link": "https://www.youtube.com/watch?v=vlG5BLGNroc",
-   "source": "SSG랜더스 유튜브",
-   "date": "2026-12-25T11:10:16+00:00"
-  },
-  {
-   "kind": "video",
-   "title": "랜더스와 함께하는 특별한 발걸음, 펫 프렌즈 캠페인 🐾",
-   "link": "https://www.youtube.com/watch?v=fjWRPFkAjVc",
-   "source": "SSG랜더스 유튜브",
-   "date": "2026-12-25T07:00:01+00:00"
-  },
-  {
-   "kind": "video",
-   "title": "설렘 가득한 크리스마스, 산타 랜더스가 전한 특별한 선물 🎅🎁",
-   "link": "https://www.youtube.com/watch?v=2K1UOzZ8lrI",
-   "source": "SSG랜더스 유튜브",
-   "date": "2026-12-25T05:00:01+00:00"
   }
  ],
- "updated": "2026-12-31T15:25:53.949Z"
+ "updated": "2027-01-01T03:51:09.073Z"
 }
